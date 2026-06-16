@@ -1,0 +1,703 @@
+{
+  "cssVars": {
+    "--privy-color-success-bg": "#0E3E2D",
+    "--tw-backdrop-sepia": "",
+    "--tw-ring-shadow": "0 0 #0000",
+    "--privy-color-icon-default-clicked": "#F8F8F8",
+    "--success-fade-soft": "#35c2200d",
+    "--privy-color-background-interactive-disabled": "#141824",
+    "--privy-color-error": "#FCA5A5",
+    "--brand-sub": "#188afd",
+    "--shadow-btn-warning-focus": "inset 0 2px 0 0 #ffffff40, 0 0 0 2px #0d1435, 0 0 0 4px #e3ac04",
+    "--bg-sub": "#19203f",
+    "--tw-sepia": "",
+    "--privy-color-accent-light": "hsl(217, 91%, 75%)",
+    "--privy-color-background-interactive-hover": "#7B73E5",
+    "--tw-ordinal": "",
+    "--shadow-btn-disable-xs": "inset 0 1px 0 0 #ffffff40, 0 1.5px 0 0 #262c4a",
+    "--bg-disable": "#3d435d",
+    "--tw-contain-style": "",
+    "--shadow-btn-ghost-focus": "0 0 0 2px #0d1435, 0 0 0 4px #3d435d",
+    "--tw-backdrop-invert": "",
+    "--shadow-link-gray-focus": "0 0 0 2px #0d1435, 0 0 0 4px #9ea1ae",
+    "--privy-color-icon-subtle": "#7B8491",
+    "--privy-border-radius-mdlg": "16px",
+    "--privy-color-background-clicked": "#1A2230",
+    "--tw-border-spacing-x": "0",
+    "--privy-color-icon-muted": "#9BA2AE",
+    "--lightningcss-dark": "",
+    "--warning-base": "#fcbf04",
+    "--tw-backdrop-grayscale": "",
+    "--tw-hue-rotate": "",
+    "--icon-strong": "#fff",
+    "--shadow-btn-inverse": "inset 0 2px 0 0 #01030d26, 0 3px 0 0 #262c4a",
+    "--privy-color-foreground-3": "#7B8491",
+    "--privy-border-radius-xs": "6px",
+    "--tw-pan-y": "",
+    "--privy-accent-has-good-contrast": "1",
+    "--privy-color-icon-inverse": "#020713",
+    "--privy-color-icon-warning": "#FDF27B",
+    "--privy-color-error-bg": "#2E0C18",
+    "--tw-ring-color": "#3b82f680",
+    "--warning-fade": "#fcbf040d",
+    "--privy-color-foreground-4": "#1F2937",
+    "--privy-color-foreground-clicked": "#F8F8F8",
+    "--privy-color-error-light": "#2E0C18",
+    "--tw-rotate": "0",
+    "--privy-color-accent": "hsl(217, 91%, 60%)",
+    "--tw-ring-offset-color": "#fff",
+    "--privy-color-icon-interactive-clicked": "#6560CC",
+    "--bg-regular": "#212a50",
+    "--privy-color-icon-muted-disabled-alt": "#404452",
+    "--icon-sub": "#737196",
+    "--privy-color-icon-default": "#F8F8F8",
+    "--privy-color-background-interactive-clicked": "#6560CC",
+    "--privy-border-radius-sm": "8px",
+    "--privy-color-accent-dark": "hsl(217, 91%, 54%)",
+    "--shadow-btn-warning": "inset 0 2px 0 0 #fff6, 0 3px 0 0 #262c4a",
+    "--success-sub": "#35c220",
+    "--bg-strong": "#090e25",
+    "--privy-color-icon-subtle-hover": "#8B939E",
+    "--tw-ring-offset-width": "0px",
+    "--privy-color-icon-interactive": "#88B6FF",
+    "--privy-color-border-interactive-hover": "#88B0FF",
+    "--tw-gradient-via-position": "",
+    "--privy-color-success": "#0E3E2D",
+    "--privy-height-modal-full": "620px",
+    "--privy-color-icon-error-hover": "#F05555",
+    "--tw-saturate": "",
+    "--privy-border-radius-lg": "24px",
+    "--tw-scroll-snap-strictness": "proximity",
+    "--privy-color-background-hover": "#101724",
+    "--tw-grayscale": "",
+    "--bg-inverse": "#fff",
+    "--tw-backdrop-hue-rotate": "",
+    "--privy-color-icon-error": "#EF4444",
+    "--tw-shadow-colored": "0 0 #0000",
+    "--destructive-fade-soft": "#f03d3d0d",
+    "--bg-transparent": "#9ea1ae26",
+    "--privy-color-border-success": "#317056",
+    "--tw-gradient-to-position": "",
+    "--tw-numeric-fraction": "",
+    "--shadow-link-destructive-focus": "0 0 0 2px #0d1435, 0 0 0 4px #f03d3d",
+    "--shadow-btn-light-stroke": "inset 0 1.5px 0 0 #ffffff12, 0 0 0 2px #0d1435, 0 0 0 4px #3d435d",
+    "--tw-skew-y": "0",
+    "--privy-color-icon-muted-hover": "#AEB3BD",
+    "--privy-color-foreground-hover": "#F8F8F8",
+    "--tw-slashed-zero": "",
+    "--success-fade": "#35c220a6",
+    "--privy-color-icon-default-disabled": "#404452",
+    "--privy-color-foreground-accent": "hsl(246, 84%, 5%)",
+    "--tw-backdrop-opacity": "",
+    "--tw-gradient-from-position": "",
+    "--secondary-sub": "#fca0ff",
+    "--tw-pinch-zoom": "",
+    "--tw-contain-paint": "",
+    "--privy-color-foreground-interactive-hover": "#8C88E5",
+    "--privy-color-border-info": "#5B83D3",
+    "--tw-ring-offset-shadow": "0 0 #0000",
+    "--privy-color-accent-hover": "hsl(217, 91%, 90%)",
+    "--brand-fade": "#188afd26",
+    "--privy-color-icon-subtle-clicked": "#78818E",
+    "--shadow-btn-secondary-focus": "inset 0 1px 0 0 #ffffff40, 0 0 0 2px #0d1435, 0 0 0 4px #fca0ff",
+    "--privy-color-foreground-disabled": "#404452",
+    "--stroke-fade": "#19203f",
+    "--privy-color-icon-muted-clicked": "#9097A5",
+    "--secondary-fade": "#fb88ff26",
+    "--pending-fade": "#ffaa6c26",
+    "--tw-backdrop-saturate": "",
+    "--privy-color-background": "#020713",
+    "--shadow-btn-inverse-stroke": "inset 0 1px 0 0 #01030d26, 0 0 0 2px #0d1435, 0 0 0 4px #9ea1ae",
+    "--shadow-btn-destructive-xs": "inset 0 1px 0 0 #fff6, 0 1.5px 0 0 #262c4a",
+    "--shadow-btn-inverse-xs": "inset 0 1px 0 0 #01030d26, 0 1.5px 0 0 #262c4a",
+    "--tw-ring-inset": "",
+    "--destructive-base": "#f03d3d",
+    "--privy-color-background-disabled": "#020713",
+    "--privy-color-foreground-interactive": "#A29EFF",
+    "--privy-color-foreground-2": "#9BA2AE",
+    "--stroke-sub": "#262c4a",
+    "--destructive-strong": "#d83737",
+    "--tw-numeric-spacing": "",
+    "--privy-color-icon-error-clicked": "#EF4444",
+    "--warning-strong": "#e3ac04",
+    "--stroke-regular": "#3d435d",
+    "--background": "#060a1a",
+    "--privy-color-warn-bg": "#373827",
+    "--tw-brightness": "",
+    "--privy-color-icon-subtle-disabled": "#404452",
+    "--privy-color-error-bg-hover": "#441821",
+    "--tw-scale-y": "1",
+    "--privy-color-info-bg-hover": "#141824",
+    "--tw-backdrop-contrast": "",
+    "--tw-drop-shadow": "",
+    "--privy-color-border-hover": "#34304A",
+    "--privy-color-icon-muted-disabled": "#404452",
+    "--shadow-input-warning": "inset 0 0 0 2px #fcbf040d, 0 0 0 2px #0d1435, 0 0 0 4px #fcbf04",
+    "--privy-color-border-warning": "#FBBF24",
+    "--tw-backdrop-brightness": "",
+    "--text-disable": "#9ea1ae",
+    "--shadow-btn-light-xs": "inset 0 1.5px 0 0 #ffffff12, 0 2px 0 0 #0c1130",
+    "--shadow-input-error": "inset 0 0 0 2px #f03d3d4d, 0 0 0 2px #0d1435, 0 0 0 4px #f03d3d",
+    "--tw-pan-x": "",
+    "--tw-translate-y": "0",
+    "--shadow-btn-brand": "inset 0 2px 0 0 #ffffff40, 0 3px 0 0 #0d215d",
+    "--privy-border-radius-full": "9999px",
+    "--icon-inverse": "#01030d",
+    "--text-fade": "#3d435d",
+    "--privy-color-border-default": "#1F2937",
+    "--privy-color-border-error": "#F87171",
+    "--pending-base": "#ffaa6c",
+    "--destructive-fade": "#f03d3d4d",
+    "--tw-contain-size": "",
+    "--privy-color-icon-subtle-disabled-alt": "#404452",
+    "--tw-contrast": "",
+    "--shadow-btn-brand-focus": "inset 0 1px 0 0 #ffffff40, 0 0 0 2px #0d1435, 0 0 0 4px #185dfd",
+    "--text-inverse": "#01030d",
+    "--text-regular": "#dbdce1",
+    "--secondary-strong": "#db6ddf",
+    "--privy-color-warn-light": "#373827",
+    "--lightningcss-light": "",
+    "--brand-strong": "#134aca",
+    "--text-sub": "#737196",
+    "--tw-skew-x": "0",
+    "--privy-color-border-interactive": "#88B0FF",
+    "--tw-backdrop-blur": "",
+    "--shadow-btn-xs": "inset 0 1px 0 0 #ffffff40, 0 1.5px 0 0 #ffffff40",
+    "--bg-weak": "#3a3f5c",
+    "--icon-disable": "#9ea1ae",
+    "--tw-shadow": "0 0 #0000",
+    "--tw-translate-x": "0",
+    "--brand-base": "#185dfd",
+    "--privy-color-success-dark": "#ACEECB",
+    "--privy-color-warning-dark": "#FEF9A0",
+    "--success-base": "#35c220",
+    "--privy-color-warn": "#373827",
+    "--privy-color-background-3": "#8B86FF",
+    "--privy-color-foreground": "#F8F8F8",
+    "--tw-scale-x": "1",
+    "--privy-border-radius-md": "12px",
+    "--privy-color-background-interactive": "#8B86FF",
+    "--privy-color-info-bg": "#1F2937",
+    "--privy-color-border-focus": "#F8F8FC",
+    "--privy-color-icon-interactive-hover": "#7B73E5",
+    "--tw-border-spacing-y": "0",
+    "--text-strong": "#fff",
+    "--shadow-btn-brand-xs": "inset 0 1px 0 0 #ffffff40, 0 1.5px 0 0 #0d215d",
+    "--stroke-strong": "#dbdce1",
+    "--shadow-btn-light": "inset 0 1.5px 0 0 #ffffff12, 0 3px 0 0 #0c1130",
+    "--privy-color-success-light": "#0E3E2D",
+    "--privy-color-icon-default-hover": "#F8F8F8",
+    "--privy-height-modal-compact": "480px",
+    "--privy-color-icon-success": "#88E3B5",
+    "--bg-surface": "#0d1435",
+    "--privy-color-error-dark": "#FCA5A5",
+    "--secondary-base": "#fb88ff",
+    "--tw-blur": "",
+    "--shadow-cell-hover": "0 2px 0 0 #134aca, inset 0 2px 0 0 #188afd",
+    "--tw-invert": "",
+    "--privy-link-navigation-color": "hsl(217, 91%, 60%)",
+    "--foreground": "#dbdce1",
+    "--bg-fade": "#9ea1ae",
+    "--shadow-input-focus": "inset 0 0 0 2px #6e7286, 0 0 0 2px #0d1435, 0 0 0 4px #185dfd",
+    "--shadow-btn-destructive-focus": "inset 0 1px 0 0 #ffffff40, 0 0 0 2px #0d1435, 0 0 0 4px #f03d3d",
+    "--shadow-btn-disable": "inset 0 2px 0 0 #ffffff40, 0 3px 0 0 #262c4a",
+    "--shadow-link-brand-focus": "0 0 0 2px #0d1435, 0 0 0 4px #185dfd",
+    "--privy-color-accent-darkest": "hsl(0, 0%, 0%)",
+    "--tw-numeric-figure": "",
+    "--privy-color-background-2": "#1A2230",
+    "--tw-contain-layout": "",
+    "--privy-link-navigation-decoration": "none"
+  },
+  "fonts": [
+    "Open Sauce Two 400 normal",
+    "Open Sauce Two 500 normal",
+    "Open Sauce Two 500 italic",
+    "Open Sauce Two 600 normal",
+    "Open Sauce Two 700 normal",
+    "Open Sauce Two 700 italic"
+  ],
+  "keyframes": [
+    "@keyframes panelIn { \n  0% { opacity: 0; transform: translateY(12px) scale(0.97); }\n  100% { opacity: 1; transform: translateY(0px) scale(1); }\n}",
+    "@keyframes panelOut { \n  0% { opacity: 1; transform: translateY(0px) scale(1); }\n  100% { opacity: 0; transform: translateY(12px) scale(0.97); }\n}",
+    "@keyframes blinkingDot { \n  0% { opacity: 0.2; }\n  50% { opacity: 1; }\n  100% { opacity: 0.2; }\n}",
+    "@keyframes messageIn { \n  0% { opacity: 0; max-height: 0px; }\n  40% { opacity: 0; max-height: 200px; }\n  100% { opacity: 1; max-height: 200px; }\n}",
+    "@keyframes ping { \n  75%, 100% { opacity: 0; transform: scale(2); }\n}",
+    "@keyframes pulse { \n  50% { opacity: 0.5; }\n}",
+    "@keyframes signInGlow { \n  0%, 100% { box-shadow: rgba(240, 61, 61, 0.4) 0px 0px 4px 1px; }\n  50% { box-shadow: rgba(240, 61, 61, 0.85) 0px 0px 13px 4px; }\n}",
+    "@keyframes spin { \n  100% { transform: rotate(360deg); }\n}",
+    "@keyframes tooltip-in { \n  0% { opacity: 0; transform: scale(0.96); }\n  100% { opacity: 1; transform: scale(1); }\n}",
+    "@keyframes tooltip-out { \n  0% { opacity: 1; transform: scale(1); }\n  100% { opacity: 0; transform: scale(0.96); }\n}",
+    "@keyframes blink { \n  25% { opacity: 0.6; }\n  50% { opacity: 0.8; }\n  100% { opacity: 1; }\n}",
+    "@keyframes slide-in-left { \n  0% { opacity: 0; transform: translate(-100%); }\n  100% { opacity: 1; transform: translate(0px); }\n}",
+    "@keyframes slide-out-left { \n  0% { opacity: 1; transform: translate(0px); }\n  100% { opacity: 0; transform: translate(-100%); }\n}",
+    "@keyframes slide-in-right { \n  0% { opacity: 0; transform: translate(100%); }\n  100% { opacity: 1; transform: translate(0px); }\n}",
+    "@keyframes slide-out-right { \n  0% { opacity: 1; transform: translate(0px); }\n  100% { opacity: 0; transform: translate(100%); }\n}",
+    "@keyframes slide-in-up { \n  0% { opacity: 0; transform: translateY(8px); }\n  100% { opacity: 1; transform: translateY(0px); }\n}",
+    "@keyframes infobar-loader-0 { \n  0%, 24% { background-position: 25% 0px, 75% 0px; }\n  40% { background-position: 25% 0px, 85% 0px; }\n  50%, 72% { background-position: 25% 0px, 75% 0px; }\n  90% { background-position: 15% 0px, 75% 0px; }\n  100% { background-position: 25% 0px, 75% 0px; }\n}",
+    "@keyframes infobar-loader-1 { \n  100% { transform: translate(0.1px); }\n}",
+    "@keyframes flashAnimation { \n  0% { opacity: 1; }\n  50% { opacity: 0.5; }\n  100% { opacity: 0; }\n}",
+    "@keyframes modalFadeIn { \n  0% { opacity: 0; }\n  100% { opacity: 1; }\n}",
+    "@keyframes modalSlideIn { \n  0% { opacity: 0; transform: scale(0.95) translateY(10px); }\n  100% { opacity: 1; transform: scale(1) translateY(0px); }\n}",
+    "@keyframes qrScanLine { \n  0% { opacity: 0.2; transform: translateY(-50%); }\n  50% { opacity: 1; transform: translateY(50%); }\n  100% { opacity: 0.2; transform: translateY(-50%); }\n}",
+    "@keyframes mobileSheetSlideIn { \n  0% { transform: translateY(100%); }\n  100% { transform: translateY(0px); }\n}",
+    "@keyframes modalFadeOut { \n  0% { opacity: 1; }\n  100% { opacity: 0; }\n}",
+    "@keyframes modalSlideOut { \n  0% { opacity: 1; transform: scale(1) translateY(0px); }\n  100% { opacity: 0; transform: scale(0.95) translateY(10px); }\n}",
+    "@keyframes confirmWobble { \n  0% { transform: scale(1) rotate(0deg); }\n  15% { transform: scale(1.03) rotate(-1.5deg); }\n  30% { transform: scale(1.05) rotate(1.5deg); }\n  45% { transform: scale(1.03) rotate(-1deg); }\n  60% { transform: scale(1.02) rotate(1deg); }\n  75% { transform: scale(1.01) rotate(-0.5deg); }\n  100% { opacity: 0; transform: scale(0.95) rotate(0deg); }\n}",
+    "@keyframes mobileMenuSlideDown { \n  0% { opacity: 0; transform: translateY(-8px); }\n  100% { opacity: 1; transform: translateY(0px); }\n}",
+    "@keyframes ob-spin { \n  0% { transform: rotate(0deg); }\n  100% { transform: rotate(360deg); }\n}",
+    "@keyframes bloodDripDown { \n  0% { transform-origin: center top; transform: scaleY(0); }\n  100% { transform-origin: center top; transform: scaleY(1); }\n}",
+    "@keyframes wastedIn { \n  0% { opacity: 0; transform: scale(2.5) rotate(-5deg); }\n  30% { opacity: 1; transform: scale(0.88) rotate(2deg); }\n  50% { transform: scale(1.06) rotate(-1deg); }\n  70% { transform: scale(0.97) rotate(0.5deg); }\n  100% { opacity: 1; transform: scale(1) rotate(0deg); }\n}",
+    "@keyframes wastedOut { \n  0% { opacity: 1; transform: scale(1); }\n  100% { opacity: 0; transform: scale(1.1); }\n}",
+    "@keyframes tastyBlockReveal { \n  0% { opacity: 0; }\n  100% { opacity: 1; }\n}",
+    "@keyframes nuke-explode { \n  0% { opacity: 1; filter: brightness(); transform: translate(0px) scale(1); }\n  5% { transform: translate(-5px) scale(1) rotate(-0.7deg); }\n  10% { transform: translate(5px) scale(1) rotate(0.7deg); }\n  15% { transform: translate(-4px) scale(1) rotate(-0.5deg); }\n  20% { transform: translate(4px) scale(1) rotate(0.5deg); }\n  26% { filter: brightness(1.2); transform: translate(-3px) scale(1.01) rotate(-0.3deg); }\n  33% { filter: brightness(1.6) saturate(1.5); transform: translate(3px) scale(1.03) rotate(0.3deg); }\n  40% { opacity: 1; filter: brightness(2) saturate(2)",
+    "@keyframes position-row-in { \n  0% { opacity: 0; transform: translate(-20px); }\n  100% { opacity: 1; transform: translate(0px); }\n}",
+    "@keyframes order-row-in { \n  0% { opacity: 0; transform: translate(-16px); }\n  100% { opacity: 1; transform: translate(0px); }\n}",
+    "@keyframes pool-row-glow-pulse { \n  0% { background: rgba(24, 138, 253, 0); box-shadow: rgba(24, 138, 253, 0) 0px 0px inset; }\n  12% { background: rgba(24, 138, 253, 0.14); box-shadow: rgba(24, 138, 253, 0.75) 0px 0px 24px 2px inset; }\n  45% { background: rgba(24, 138, 253, 0.09); box-shadow: rgba(24, 138, 253, 0.5) 0px 0px 22px 2px inset; }\n  100% { background: rgba(24, 138, 253, 0); box-shadow: rgba(24, 138, 253, 0) 0px 0px inset; }\n}",
+    "@keyframes nuke-particle { \n  0% { opacity: 1; transform: translate(0px) scale(1); }\n  100% { transform: translate(var(--px), var(--py)) scale(0); opacity: 0; }\n}",
+    "@keyframes loader-text-reveal { \n  0% { text-shadow: calc(0*var(--w)) -1.2em var(--c),calc(-1*var(--w)) -1.2em var(--c),calc(-2*var(--w)) -1.2em var(--c),calc(-3*var(--w)) -1.2em var(--c),calc(-4*var(--w)) -1.2em var(--c), calc(-5*var(--w)) -1.2em var(--c),calc(-6*var(--w)) -1.2em var(--c),calc(-7*var(--w)) -1.2em var(--c),calc(-8*var(--w)) -1.2em var(--c),calc(-9*var(--w)) -1.2em var(--c); }\n  4% { text-shadow: calc(0*var(--w)) 0 var(--c),calc(-1*var(--w)) -1.2em var(--c),calc(-2*var(--w)) -1.2em var(--c),calc(-3*var(--w)) -1.2em var(--c),calc(-4*var(--w)) -1.2em var(--c), calc(-5*var(--w)) -",
+    "@keyframes celebration-shake { \n  0%, 100% { transform: translate(0px); }\n  10% { transform: translate(-3px, 1px); }\n  20% { transform: translate(3px, -2px); }\n  30% { transform: translate(-4px, 2px); }\n  40% { transform: translate(4px, -1px); }\n  50% { transform: translate(-3px, 3px); }\n  60% { transform: translate(3px, -3px); }\n  70% { transform: translate(-2px, 2px); }\n  80% { transform: translate(2px, -2px); }\n  90% { transform: translate(-3px, 1px); }\n}",
+    "@keyframes celebration-float-up { \n  0% { opacity: 1; transform: translateY(0px) scale(1); }\n  15% { opacity: 1; transform: translateY(-10px) scale(1.1); }\n  60% { opacity: 1; transform: translateY(-15px) scale(1.05); }\n  100% { opacity: 0; transform: translateY(-50px) scale(0.8); }\n}"
+  ],
+  "animatedRules": [
+    {
+      "sel": ".animate-\\[modalFadeIn_180ms_ease-out\\]",
+      "animation": "0.18s ease-out 0s 1 normal none running modalFadeIn",
+      "transition": ""
+    },
+    {
+      "sel": ".animate-\\[panelIn_150ms_ease-out\\]",
+      "animation": "0.15s ease-out 0s 1 normal none running panelIn",
+      "transition": ""
+    },
+    {
+      "sel": ".animate-\\[panelIn_250ms_ease-in-out_forwards\\]",
+      "animation": "0.25s ease-in-out 0s 1 normal forwards running panelIn",
+      "transition": ""
+    },
+    {
+      "sel": ".animate-\\[panelOut_250ms_ease-in-out_forwards\\]",
+      "animation": "0.25s ease-in-out 0s 1 normal forwards running panelOut",
+      "transition": ""
+    },
+    {
+      "sel": ".animate-blink-dot",
+      "animation": "1.2s cubic-bezier(0.55, 0.085, 0.68, 0.53) 0s infinite normal none running blinkingDot",
+      "transition": ""
+    },
+    {
+      "sel": ".animate-message-in",
+      "animation": "0.6s ease-out 0s 1 normal forwards running messageIn",
+      "transition": ""
+    },
+    {
+      "sel": ".animate-ping",
+      "animation": "1s cubic-bezier(0, 0, 0.2, 1) 0s infinite normal none running ping",
+      "transition": ""
+    },
+    {
+      "sel": ".animate-pulse",
+      "animation": "2s cubic-bezier(0.4, 0, 0.6, 1) 0s infinite normal none running pulse",
+      "transition": ""
+    },
+    {
+      "sel": ".animate-sign-in-glow",
+      "animation": "1.6s ease-in-out 0s infinite normal none running signInGlow",
+      "transition": ""
+    },
+    {
+      "sel": ".animate-spin",
+      "animation": "1s linear 0s infinite normal none running spin",
+      "transition": ""
+    },
+    {
+      "sel": ".price-blink",
+      "animation": "0.5s linear 0s 1 normal none running blink",
+      "transition": ""
+    },
+    {
+      "sel": "input:-webkit-autofill",
+      "animation": "",
+      "transition": "background-color 9999s ease-in-out"
+    },
+    {
+      "sel": "input:-webkit-autofill:hover",
+      "animation": "",
+      "transition": "background-color 9999s ease-in-out"
+    },
+    {
+      "sel": "input:-webkit-autofill:focus",
+      "animation": "",
+      "transition": "background-color 9999s ease-in-out"
+    },
+    {
+      "sel": "input:-webkit-autofill:active",
+      "animation": "",
+      "transition": "background-color 9999s ease-in-out"
+    },
+    {
+      "sel": "textarea:-webkit-autofill",
+      "animation": "",
+      "transition": "background-color 9999s ease-in-out"
+    },
+    {
+      "sel": "select:-webkit-autofill",
+      "animation": "",
+      "transition": "background-color 9999s ease-in-out"
+    },
+    {
+      "sel": ".animate-slide-in-left",
+      "animation": "0.2s ease-out 0s 1 normal none running slide-in-left",
+      "transition": ""
+    },
+    {
+      "sel": ".animate-slide-out-left",
+      "animation": "0.2s ease-in 0s 1 normal forwards running slide-out-left",
+      "transition": ""
+    },
+    {
+      "sel": ".animate-slide-in-right",
+      "animation": "0.2s ease-out 0s 1 normal none running slide-in-right",
+      "transition": ""
+    },
+    {
+      "sel": ".animate-slide-out-right",
+      "animation": "0.2s ease-in 0s 1 normal forwards running slide-out-right",
+      "transition": ""
+    },
+    {
+      "sel": ".animate-slide-in-up",
+      "animation": "0.3s ease-out 0s 1 normal none running slide-in-up",
+      "transition": ""
+    },
+    {
+      "sel": ".info-bar-loader",
+      "animation": "1s linear 0s infinite normal none running infobar-loader-0",
+      "transition": ""
+    },
+    {
+      "sel": ".info-bar-loader::before",
+      "animation": "1s cubic-bezier(0.5, 300, 0.5, -300) 0s infinite normal none running infobar-loader-1",
+      "transition": ""
+    },
+    {
+      "sel": ".react-datepicker__day",
+      "animation": "",
+      "transition": "background-color 0.15s"
+    },
+    {
+      "sel": ".ob-spinner",
+      "animation": "2.5s linear 0s infinite normal none running ob-spin",
+      "transition": ""
+    },
+    {
+      "sel": ".tasty-block-reveal",
+      "animation": "60ms ease-out 80ms 1 normal forwards running tastyBlockReveal",
+      "transition": ""
+    },
+    {
+      "sel": ".animate-nuke-explode",
+      "animation": "1.5s ease-in 0s 1 normal forwards running nuke-explode",
+      "transition": ""
+    },
+    {
+      "sel": ".animate-position-row-in",
+      "animation": "position-row-in",
+      "transition": ""
+    },
+    {
+      "sel": ".order-row-enter",
+      "animation": "order-row-in",
+      "transition": ""
+    },
+    {
+      "sel": ".pool-row-glow::after",
+      "animation": "2s ease-out 0s 1 normal none running pool-row-glow-pulse",
+      "transition": ""
+    },
+    {
+      "sel": ".nuke-particle",
+      "animation": "nuke-particle",
+      "transition": ""
+    },
+    {
+      "sel": ".loader-text",
+      "animation": "2s ease 0s infinite normal none running loader-text-reveal",
+      "transition": ""
+    },
+    {
+      "sel": ".data-\\[state\\=closed\\]\\:animate-\\[tooltip-out_100ms_ease-in\\][data-state=\"closed\"]",
+      "animation": "0.1s ease-in 0s 1 normal none running tooltip-out",
+      "transition": ""
+    },
+    {
+      "sel": ".data-\\[state\\=delayed-open\\]\\:animate-\\[tooltip-in_150ms_ease-out\\][data-state=\"delayed-open\"]",
+      "animation": "0.15s ease-out 0s 1 normal none running tooltip-in",
+      "transition": ""
+    },
+    {
+      "sel": "[data-vaul-drawer]",
+      "animation": "",
+      "transition": "transform 0.5s cubic-bezier(0.32, 0.72, 0, 1)"
+    },
+    {
+      "sel": "[data-vaul-drawer][data-vaul-snap-points=\"false\"][data-vaul-drawer-direction=\"bottom\"][data-state=\"open\"]",
+      "animation": "slideFromBottom",
+      "transition": ""
+    },
+    {
+      "sel": "[data-vaul-drawer][data-vaul-snap-points=\"false\"][data-vaul-drawer-direction=\"bottom\"][data-state=\"closed\"]",
+      "animation": "slideToBottom",
+      "transition": ""
+    },
+    {
+      "sel": "[data-vaul-drawer][data-vaul-snap-points=\"false\"][data-vaul-drawer-direction=\"top\"][data-state=\"open\"]",
+      "animation": "slideFromTop",
+      "transition": ""
+    },
+    {
+      "sel": "[data-vaul-drawer][data-vaul-snap-points=\"false\"][data-vaul-drawer-direction=\"top\"][data-state=\"closed\"]",
+      "animation": "slideToTop",
+      "transition": ""
+    },
+    {
+      "sel": "[data-vaul-drawer][data-vaul-snap-points=\"false\"][data-vaul-drawer-direction=\"left\"][data-state=\"open\"]",
+      "animation": "slideFromLeft",
+      "transition": ""
+    },
+    {
+      "sel": "[data-vaul-drawer][data-vaul-snap-points=\"false\"][data-vaul-drawer-direction=\"left\"][data-state=\"closed\"]",
+      "animation": "slideToLeft",
+      "transition": ""
+    },
+    {
+      "sel": "[data-vaul-drawer][data-vaul-snap-points=\"false\"][data-vaul-drawer-direction=\"right\"][data-state=\"open\"]",
+      "animation": "slideFromRight",
+      "transition": ""
+    },
+    {
+      "sel": "[data-vaul-drawer][data-vaul-snap-points=\"false\"][data-vaul-drawer-direction=\"right\"][data-state=\"closed\"]",
+      "animation": "slideToRight",
+      "transition": ""
+    },
+    {
+      "sel": "[data-vaul-overlay][data-vaul-snap-points=\"false\"][data-state=\"open\"]",
+      "animation": "fadeIn",
+      "transition": ""
+    },
+    {
+      "sel": "[data-vaul-overlay][data-state=\"closed\"]",
+      "animation": "fadeOut",
+      "transition": ""
+    },
+    {
+      "sel": "[data-vaul-animate=\"false\"]",
+      "animation": "auto ease 0s 1 normal none running none",
+      "transition": ""
+    },
+    {
+      "sel": "[data-vaul-overlay][data-vaul-snap-points=\"true\"]",
+      "animation": "",
+      "transition": "opacity 0.5s cubic-bezier(0.32, 0.72, 0, 1)"
+    }
+  ],
+  "topColors": [
+    [
+      "rgb(219, 220, 225)",
+      517
+    ],
+    [
+      "rgb(255, 255, 255)",
+      173
+    ],
+    [
+      "rgb(115, 113, 150)",
+      168
+    ],
+    [
+      "rgb(74, 80, 104)",
+      31
+    ],
+    [
+      "rgb(251, 136, 255)",
+      30
+    ],
+    [
+      "rgb(24, 138, 253)",
+      26
+    ],
+    [
+      "rgb(138, 142, 168)",
+      16
+    ],
+    [
+      "rgb(251, 191, 36)",
+      3
+    ],
+    [
+      "rgb(240, 61, 61)",
+      3
+    ],
+    [
+      "rgb(107, 113, 148)",
+      3
+    ],
+    [
+      "rgb(245, 166, 35)",
+      2
+    ],
+    [
+      "rgb(113, 113, 122)",
+      1
+    ],
+    [
+      "rgb(61, 67, 93)",
+      1
+    ],
+    [
+      "rgb(0, 0, 0)",
+      1
+    ]
+  ],
+  "topBackgrounds": [
+    [
+      "rgb(13, 20, 53)",
+      39
+    ],
+    [
+      "rgb(61, 67, 93)",
+      24
+    ],
+    [
+      "rgb(25, 32, 63)",
+      18
+    ],
+    [
+      "rgb(33, 42, 80)",
+      12
+    ],
+    [
+      "rgb(24, 93, 253)",
+      11
+    ],
+    [
+      "rgb(33, 42, 81)",
+      8
+    ],
+    [
+      "rgb(9, 13, 40)",
+      7
+    ],
+    [
+      "rgb(255, 255, 255)",
+      7
+    ],
+    [
+      "rgb(59, 130, 246)",
+      3
+    ],
+    [
+      "rgb(9, 14, 37)",
+      2
+    ],
+    [
+      "rgb(180, 193, 255)",
+      2
+    ],
+    [
+      "rgb(38, 44, 74)",
+      2
+    ],
+    [
+      "rgb(240, 61, 61)",
+      2
+    ],
+    [
+      "rgb(6, 10, 26)",
+      1
+    ],
+    [
+      "rgb(220, 38, 38)",
+      1
+    ]
+  ],
+  "topRadii": [
+    [
+      "9999px",
+      54
+    ],
+    [
+      "2px",
+      44
+    ],
+    [
+      "8px",
+      18
+    ],
+    [
+      "10px",
+      17
+    ],
+    [
+      "0px 8px 8px 0px",
+      12
+    ],
+    [
+      "4px",
+      11
+    ],
+    [
+      "6px",
+      10
+    ],
+    [
+      "24px",
+      5
+    ],
+    [
+      "8px 8px 0px 0px",
+      1
+    ],
+    [
+      "16px",
+      1
+    ],
+    [
+      "12px",
+      1
+    ]
+  ],
+  "topFontFamilies": [
+    [
+      "\"Open Sauce Two\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, sans-serif",
+      976
+    ]
+  ],
+  "topFontSizes": [
+    [
+      "16px",
+      664
+    ],
+    [
+      "11px",
+      135
+    ],
+    [
+      "12px",
+      135
+    ],
+    [
+      "13px",
+      23
+    ],
+    [
+      "14px",
+      13
+    ],
+    [
+      "10px",
+      6
+    ]
+  ],
+  "title": "$65,661.50 | BTC | Vibe Trading",
+  "bodyBg": "rgb(6, 10, 26)"
+}

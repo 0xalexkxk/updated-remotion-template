@@ -62,8 +62,8 @@ const LABELS = {
 
 // ── Per-token framing (driven by the active.json the engine renders) ──
 // make.mjs can rewrite PAIR / SUB / LEV to match the config.
-const PAIR = "JUP-USDC";
-const SUB = "Jupiter";
+const PAIR = "JOTCHUA/USDC";
+const SUB = "Jotchua";
 const LEV = "20x";
 const TF = "1m";
 

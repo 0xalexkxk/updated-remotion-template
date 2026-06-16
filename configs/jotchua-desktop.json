@@ -1,0 +1,39 @@
+{
+  "name": "Jotchua",
+  "ticker": "JOTCHUA",
+  "pair": "JOTCHUA/USDC",
+  "sub": "Jotchua",
+  "leverage": "20x",
+  "chartTf": "1m",
+
+  "duration": 15,
+  "timeframe": "1m",
+  "language": "en",
+
+  "_comment": "Desktop JOTCHUA — gentle wave in the ~$0.0037-0.0041 band so the live chart + position stay coherent with the live baseplate's baked price ($0.003937) and right-axis labels. allowConsolidation for a perp-style gentle move.",
+
+  "history": {
+    "launchMcap": 0.0034,
+    "candleCount": 70,
+    "pattern": [
+      { "frac": 0.00, "mcap": 0.00340 },
+      { "frac": 0.22, "mcap": 0.00372 },
+      { "frac": 0.40, "mcap": 0.00360 },
+      { "frac": 0.58, "mcap": 0.00388 },
+      { "frac": 0.78, "mcap": 0.00378 },
+      { "frac": 1.00, "mcap": 0.00386 }
+    ]
+  },
+
+  "livePump": {
+    "anchors": [
+      { "frac": 0.00, "mult": 1.00 },
+      { "frac": 0.45, "mult": 1.03 },
+      { "frac": 0.72, "mult": 1.07 },
+      { "frac": 1.00, "mult": 1.05 }
+    ]
+  },
+
+  "poolLiquidity": 400000,
+  "allowConsolidation": true
+}

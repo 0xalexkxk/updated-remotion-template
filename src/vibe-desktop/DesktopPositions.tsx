@@ -109,7 +109,7 @@ export const DesktopPositions: React.FC<{
 
         {/* Size */}
         <div style={{ position: "absolute", left: COL.size, top: 22, display: "flex", flexDirection: "column", gap: 6 }}>
-          <span style={{ color: C.text, fontSize: 25, fontWeight: 600, fontVariantNumeric: "tabular-nums" }}>{fmtNum(pos.sizeTokens)} {pos.pair.split("/")[0]}</span>
+          <span style={{ color: C.text, fontSize: 24, fontWeight: 600, fontVariantNumeric: "tabular-nums" }}>{fmtNum(pos.sizeTokens, pos.sizeTokens >= 1000 ? 2 : 4)} {pos.pair.split("/")[0]}</span>
           <span style={{ color: C.textMute, fontSize: 23, fontVariantNumeric: "tabular-nums" }}>${pos.sizeUsd.toFixed(2)}</span>
         </div>
 
