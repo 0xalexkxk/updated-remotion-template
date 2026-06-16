@@ -20,14 +20,34 @@ export const VibeChart: React.FC<{
   height: number;
   pairLabel: string;
   tfLabel: string;
-}> = ({ view, width, height, pairLabel, tfLabel }) => {
+  /** Compositing flags. Desktop layers candles over a PNG grid + baked axis,
+   *  so it hides the built-in grid, label, and live line. */
+  showLabel?: boolean;
+  showGrid?: boolean;
+  showLiveLine?: boolean;
+  /** Fraction of height reserved for volume bars (default 0.2). */
+  volFrac?: number;
+  /** Top inset for the candle area (default 44; desktop uses ~8). */
+  topInset?: number;
+}> = ({
+  view,
+  width,
+  height,
+  pairLabel,
+  tfLabel,
+  showLabel = true,
+  showGrid = true,
+  showLiveLine = true,
+  volFrac = 0.2,
+  topInset = 44,
+}) => {
   const plotL = PAD_L;
   const plotR = width - PAD_R;
   const plotW = plotR - plotL;
 
-  // Vertical split: candles get the top ~74%, volume bars the bottom ~22%.
-  const volH = Math.round(height * 0.2);
-  const candTop = 44; // leave room under the pair label
+  // Vertical split: candles get the top, volume bars the bottom strip.
+  const volH = Math.round(height * volFrac);
+  const candTop = topInset; // leave room under the pair label
   const candBottom = height - volH - 8;
   const candH = candBottom - candTop;
 
@@ -59,14 +79,16 @@ export const VibeChart: React.FC<{
   return (
     <svg width={width} height={height} style={{ display: "block" }}>
       {/* grid */}
-      <g stroke={C.panelLine} strokeWidth={1}>
-        {hLines.map((y, i) => (
-          <line key={`h${i}`} x1={plotL} x2={plotR} y1={y} y2={y} opacity={0.6} />
-        ))}
-        {vLines.map((x, i) => (
-          <line key={`v${i}`} x1={x} x2={x} y1={candTop} y2={candBottom + volH} opacity={0.45} />
-        ))}
-      </g>
+      {showGrid && (
+        <g stroke={C.panelLine} strokeWidth={1}>
+          {hLines.map((y, i) => (
+            <line key={`h${i}`} x1={plotL} x2={plotR} y1={y} y2={y} opacity={0.6} />
+          ))}
+          {vLines.map((x, i) => (
+            <line key={`v${i}`} x1={x} x2={x} y1={candTop} y2={candBottom + volH} opacity={0.45} />
+          ))}
+        </g>
+      )}
 
       {/* candles */}
       {view.candles.map((cd, i) => {
@@ -111,28 +133,32 @@ export const VibeChart: React.FC<{
       })}
 
       {/* live price dashed line + tag */}
-      <line
-        x1={plotL}
-        x2={plotR}
-        y1={liveY}
-        y2={liveY}
-        stroke={liveColor}
-        strokeWidth={1.5}
-        strokeDasharray="6 6"
-        opacity={0.85}
-      />
+      {showLiveLine && (
+        <line
+          x1={plotL}
+          x2={plotR}
+          y1={liveY}
+          y2={liveY}
+          stroke={liveColor}
+          strokeWidth={1.5}
+          strokeDasharray="6 6"
+          opacity={0.85}
+        />
+      )}
 
       {/* pair · timeframe label */}
-      <text
-        x={plotL + 8}
-        y={28}
-        fill={C.textMute}
-        fontFamily={FONT_UI}
-        fontSize={26}
-        fontWeight={500}
-      >
-        {pairLabel} · {tfLabel}
-      </text>
+      {showLabel && (
+        <text
+          x={plotL + 8}
+          y={28}
+          fill={C.textMute}
+          fontFamily={FONT_UI}
+          fontSize={26}
+          fontWeight={500}
+        >
+          {pairLabel} · {tfLabel}
+        </text>
+      )}
     </svg>
   );
 };

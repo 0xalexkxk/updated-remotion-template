@@ -299,6 +299,13 @@ fs.writeFileSync(vibePath, vibeSrc);
 console.log(`✅ Generated active.json for ${cfg.ticker}`);
 console.log(`   ${candles.length} candles, ${ticks.length} ticks, lang=${cfg.language}, ${cfg.duration}s window`);
 
+// GEN_ONLY: just write active.json + patch constants, skip the render. Used by
+// the desktop pipeline (which renders VibeDesktop separately).
+if (process.env.GEN_ONLY) {
+  console.log('   (GEN_ONLY — skipping render)');
+  process.exit(0);
+}
+
 // ── render via the unique-name script ──────────────────────────────────
 console.log(`🎬 Rendering...`);
 const child = spawn('node', ['scripts/render.mjs'], {

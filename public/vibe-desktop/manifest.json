@@ -1,0 +1,1016 @@
+{
+  "source_image": "assets/reference/00_full_reference_screenshot_2048x1073.png",
+  "source_size_px": [
+    2048,
+    1073
+  ],
+  "asset_count": 72,
+  "notes": [
+    "Coordinates use x1,y1,x2,y2 from the original screenshot.",
+    "Cropped PNG assets keep the screenshot styling exactly inside each rectangle.",
+    "The transparent chart overlay removes dark background pixels and is intended for compositing/animation.",
+    "The clean chart grid is an approximation generated from the screenshot palette."
+  ],
+  "assets": [
+    {
+      "file": "assets/reference/00_full_reference_screenshot_2048x1073.png",
+      "description": "Original full screenshot reference, useful as a base plate or for checking placement.",
+      "source_box_xyxy": [
+        0,
+        0,
+        2048,
+        1073
+      ],
+      "size_px": [
+        2048,
+        1073
+      ]
+    },
+    {
+      "file": "assets/sections/01_top_nav_full.png",
+      "description": "Full top navigation bar with health, wallet, deposit, and account controls.",
+      "source_box_xyxy": [
+        0,
+        0,
+        2048,
+        64
+      ],
+      "size_px": [
+        2048,
+        64
+      ]
+    },
+    {
+      "file": "assets/sections/02_left_sidebar_full.png",
+      "description": "Full left vertical sidebar with navigation icons.",
+      "source_box_xyxy": [
+        0,
+        64,
+        85,
+        1049
+      ],
+      "size_px": [
+        85,
+        985
+      ]
+    },
+    {
+      "file": "assets/sections/03_main_canvas_without_topbar.png",
+      "description": "Entire app canvas below the top bar, including sidebar, chart, positions, and order panel.",
+      "source_box_xyxy": [
+        0,
+        64,
+        2048,
+        1049
+      ],
+      "size_px": [
+        2048,
+        985
+      ]
+    },
+    {
+      "file": "assets/sections/04_main_trading_area.png",
+      "description": "Main trading area excluding the left sidebar and right order panel.",
+      "source_box_xyxy": [
+        84,
+        64,
+        1600,
+        1049
+      ],
+      "size_px": [
+        1516,
+        985
+      ]
+    },
+    {
+      "file": "assets/sections/05_right_trade_panel_full.png",
+      "description": "Full right-side trading/order panel.",
+      "source_box_xyxy": [
+        1600,
+        64,
+        2048,
+        1049
+      ],
+      "size_px": [
+        448,
+        985
+      ]
+    },
+    {
+      "file": "assets/sections/06_token_market_strip_full.png",
+      "description": "Token carousel strip across the top of the trading area.",
+      "source_box_xyxy": [
+        84,
+        64,
+        1598,
+        122
+      ],
+      "size_px": [
+        1514,
+        58
+      ]
+    },
+    {
+      "file": "assets/sections/07_market_header_full.png",
+      "description": "Market header card with token, price, liquidity, OI, funding, and 24h change.",
+      "source_box_xyxy": [
+        84,
+        122,
+        1542,
+        202
+      ],
+      "size_px": [
+        1458,
+        80
+      ]
+    },
+    {
+      "file": "assets/sections/08_chart_panel_full.png",
+      "description": "Full chart panel, including toolbar, grid, candles, volume, axes, and chart controls.",
+      "source_box_xyxy": [
+        86,
+        202,
+        1543,
+        699
+      ],
+      "size_px": [
+        1457,
+        497
+      ]
+    },
+    {
+      "file": "assets/sections/09_positions_panel_full.png",
+      "description": "Full positions/history panel with empty state.",
+      "source_box_xyxy": [
+        86,
+        699,
+        1600,
+        1049
+      ],
+      "size_px": [
+        1514,
+        350
+      ]
+    },
+    {
+      "file": "assets/sections/10_bottom_footer_bar.png",
+      "description": "Bottom footer bar including social icons and footer links.",
+      "source_box_xyxy": [
+        0,
+        1048,
+        2048,
+        1073
+      ],
+      "size_px": [
+        2048,
+        25
+      ]
+    },
+    {
+      "file": "assets/topbar/top_left_brand_avatar_health.png",
+      "description": "Top-left branding, avatar, health label, and health bar.",
+      "source_box_xyxy": [
+        0,
+        0,
+        408,
+        64
+      ],
+      "size_px": [
+        408,
+        64
+      ]
+    },
+    {
+      "file": "assets/topbar/health_progress_bar.png",
+      "description": "Health status label, value, and pink progress bar.",
+      "source_box_xyxy": [
+        176,
+        6,
+        406,
+        49
+      ],
+      "size_px": [
+        230,
+        43
+      ]
+    },
+    {
+      "file": "assets/topbar/top_deposit_button.png",
+      "description": "Blue top deposit button.",
+      "source_box_xyxy": [
+        1492,
+        2,
+        1603,
+        47
+      ],
+      "size_px": [
+        111,
+        45
+      ]
+    },
+    {
+      "file": "assets/topbar/wallet_connected_menu.png",
+      "description": "Connected wallet/account dropdown pill.",
+      "source_box_xyxy": [
+        1609,
+        2,
+        1810,
+        49
+      ],
+      "size_px": [
+        201,
+        47
+      ]
+    },
+    {
+      "file": "assets/topbar/top_right_control_icons.png",
+      "description": "Right-side compact utility buttons/icons.",
+      "source_box_xyxy": [
+        1809,
+        0,
+        1970,
+        52
+      ],
+      "size_px": [
+        161,
+        52
+      ]
+    },
+    {
+      "file": "assets/topbar/user_avatar_b_button.png",
+      "description": "Purple user avatar/account button.",
+      "source_box_xyxy": [
+        1970,
+        0,
+        2048,
+        54
+      ],
+      "size_px": [
+        78,
+        54
+      ]
+    },
+    {
+      "file": "assets/icons/monkey_logo_top_left.png",
+      "description": "Small monkey logo from the top-left.",
+      "source_box_xyxy": [
+        4,
+        5,
+        40,
+        40
+      ],
+      "size_px": [
+        36,
+        35
+      ]
+    },
+    {
+      "file": "assets/icons/blue_mascot_avatar_top.png",
+      "description": "Blue/pink mascot avatar near the health widget.",
+      "source_box_xyxy": [
+        94,
+        2,
+        145,
+        53
+      ],
+      "size_px": [
+        51,
+        51
+      ]
+    },
+    {
+      "file": "assets/sidebar/sidebar_navigation_icons_upper.png",
+      "description": "Upper block of sidebar navigation icons.",
+      "source_box_xyxy": [
+        0,
+        64,
+        85,
+        387
+      ],
+      "size_px": [
+        85,
+        323
+      ]
+    },
+    {
+      "file": "assets/sidebar/sidebar_active_selected_item.png",
+      "description": "Active selected sidebar item with highlighted background.",
+      "source_box_xyxy": [
+        8,
+        198,
+        63,
+        244
+      ],
+      "size_px": [
+        55,
+        46
+      ]
+    },
+    {
+      "file": "assets/sidebar/sidebar_bottom_social_icons.png",
+      "description": "Bottom-left social icons row.",
+      "source_box_xyxy": [
+        0,
+        1045,
+        86,
+        1073
+      ],
+      "size_px": [
+        86,
+        28
+      ]
+    },
+    {
+      "file": "assets/token_tabs/token_tabs_all.png",
+      "description": "All token tabs as one strip.",
+      "source_box_xyxy": [
+        86,
+        64,
+        1596,
+        122
+      ],
+      "size_px": [
+        1510,
+        58
+      ]
+    },
+    {
+      "file": "assets/token_tabs/token_tab_did.png",
+      "description": "DID token tab crop.",
+      "source_box_xyxy": [
+        88,
+        72,
+        193,
+        111
+      ],
+      "size_px": [
+        105,
+        39
+      ]
+    },
+    {
+      "file": "assets/token_tabs/token_tab_methereum.png",
+      "description": "METHEREUM token tab crop.",
+      "source_box_xyxy": [
+        203,
+        72,
+        383,
+        111
+      ],
+      "size_px": [
+        180,
+        39
+      ]
+    },
+    {
+      "file": "assets/token_tabs/token_tab_sym.png",
+      "description": "SYM token tab crop.",
+      "source_box_xyxy": [
+        480,
+        72,
+        630,
+        111
+      ],
+      "size_px": [
+        150,
+        39
+      ]
+    },
+    {
+      "file": "assets/token_tabs/token_tab_chinese.png",
+      "description": "Chinese-named token tab crop.",
+      "source_box_xyxy": [
+        675,
+        72,
+        828,
+        111
+      ],
+      "size_px": [
+        153,
+        39
+      ]
+    },
+    {
+      "file": "assets/token_tabs/token_tab_pippin.png",
+      "description": "PIPPIN token tab crop.",
+      "source_box_xyxy": [
+        890,
+        72,
+        1030,
+        111
+      ],
+      "size_px": [
+        140,
+        39
+      ]
+    },
+    {
+      "file": "assets/token_tabs/token_tab_uranus.png",
+      "description": "URANUS token tab crop.",
+      "source_box_xyxy": [
+        1080,
+        72,
+        1232,
+        111
+      ],
+      "size_px": [
+        152,
+        39
+      ]
+    },
+    {
+      "file": "assets/token_tabs/token_tab_jotchua.png",
+      "description": "JOTCHUA token tab crop.",
+      "source_box_xyxy": [
+        1276,
+        72,
+        1420,
+        111
+      ],
+      "size_px": [
+        144,
+        39
+      ]
+    },
+    {
+      "file": "assets/token_tabs/token_tab_carousel_arrows.png",
+      "description": "Token carousel left/right arrow controls.",
+      "source_box_xyxy": [
+        1472,
+        72,
+        1543,
+        111
+      ],
+      "size_px": [
+        71,
+        39
+      ]
+    },
+    {
+      "file": "assets/components/active_token_card_jup.png",
+      "description": "Active JUP/Jupiter token info card.",
+      "source_box_xyxy": [
+        89,
+        124,
+        420,
+        199
+      ],
+      "size_px": [
+        331,
+        75
+      ]
+    },
+    {
+      "file": "assets/icons/jup_large_token_icon.png",
+      "description": "Large JUP token icon from the market header.",
+      "source_box_xyxy": [
+        98,
+        137,
+        154,
+        194
+      ],
+      "size_px": [
+        56,
+        57
+      ]
+    },
+    {
+      "file": "assets/components/price_jup_usd_with_arrow.png",
+      "description": "JUP price display with upward indicator.",
+      "source_box_xyxy": [
+        412,
+        124,
+        566,
+        199
+      ],
+      "size_px": [
+        154,
+        75
+      ]
+    },
+    {
+      "file": "assets/components/metric_market_cap.png",
+      "description": "Market Cap metric block.",
+      "source_box_xyxy": [
+        568,
+        129,
+        680,
+        195
+      ],
+      "size_px": [
+        112,
+        66
+      ]
+    },
+    {
+      "file": "assets/components/metric_spot_liquidity.png",
+      "description": "Spot Liquidity metric block.",
+      "source_box_xyxy": [
+        680,
+        129,
+        795,
+        195
+      ],
+      "size_px": [
+        115,
+        66
+      ]
+    },
+    {
+      "file": "assets/components/metric_perps_oi.png",
+      "description": "Perps OI metric block.",
+      "source_box_xyxy": [
+        795,
+        129,
+        895,
+        195
+      ],
+      "size_px": [
+        100,
+        66
+      ]
+    },
+    {
+      "file": "assets/components/metric_available_oi.png",
+      "description": "Available OI up/down metric block.",
+      "source_box_xyxy": [
+        895,
+        129,
+        1030,
+        195
+      ],
+      "size_px": [
+        135,
+        66
+      ]
+    },
+    {
+      "file": "assets/components/metric_funding_and_timer.png",
+      "description": "12H funding metric plus countdown timer.",
+      "source_box_xyxy": [
+        1028,
+        129,
+        1290,
+        195
+      ],
+      "size_px": [
+        262,
+        66
+      ]
+    },
+    {
+      "file": "assets/components/metric_change_24h.png",
+      "description": "24h change metric block.",
+      "source_box_xyxy": [
+        1290,
+        129,
+        1438,
+        195
+      ],
+      "size_px": [
+        148,
+        66
+      ]
+    },
+    {
+      "file": "assets/components/market_header_people_icon.png",
+      "description": "Small people/user count icon on the right of market header.",
+      "source_box_xyxy": [
+        1468,
+        150,
+        1543,
+        195
+      ],
+      "size_px": [
+        75,
+        45
+      ]
+    },
+    {
+      "file": "assets/chart/chart_toolbar_full.png",
+      "description": "Complete chart toolbar with timeframes and drawing/setting icons.",
+      "source_box_xyxy": [
+        93,
+        209,
+        568,
+        241
+      ],
+      "size_px": [
+        475,
+        32
+      ]
+    },
+    {
+      "file": "assets/chart/chart_timeframes.png",
+      "description": "Chart timeframe selector row.",
+      "source_box_xyxy": [
+        93,
+        209,
+        330,
+        241
+      ],
+      "size_px": [
+        237,
+        32
+      ]
+    },
+    {
+      "file": "assets/chart/chart_drawing_tools.png",
+      "description": "Chart drawing/settings icons area.",
+      "source_box_xyxy": [
+        329,
+        209,
+        568,
+        241
+      ],
+      "size_px": [
+        239,
+        32
+      ]
+    },
+    {
+      "file": "assets/chart/chart_plot_with_axes.png",
+      "description": "Main chart plot with grid, candles, volume, and right price labels.",
+      "source_box_xyxy": [
+        86,
+        241,
+        1543,
+        660
+      ],
+      "size_px": [
+        1457,
+        419
+      ]
+    },
+    {
+      "file": "assets/chart/chart_plot_inner_candles_volume.png",
+      "description": "Inner chart area with candlesticks and volume, without right price labels.",
+      "source_box_xyxy": [
+        88,
+        242,
+        1447,
+        660
+      ],
+      "size_px": [
+        1359,
+        418
+      ]
+    },
+    {
+      "file": "assets/chart/chart_volume_strip.png",
+      "description": "Volume bars strip from the bottom of the chart.",
+      "source_box_xyxy": [
+        88,
+        574,
+        1447,
+        660
+      ],
+      "size_px": [
+        1359,
+        86
+      ]
+    },
+    {
+      "file": "assets/chart/chart_price_axis_labels.png",
+      "description": "Right-side chart price axis labels.",
+      "source_box_xyxy": [
+        1444,
+        242,
+        1543,
+        660
+      ],
+      "size_px": [
+        99,
+        418
+      ]
+    },
+    {
+      "file": "assets/chart/chart_bottom_time_axis.png",
+      "description": "Bottom chart time axis labels.",
+      "source_box_xyxy": [
+        88,
+        652,
+        1447,
+        699
+      ],
+      "size_px": [
+        1359,
+        47
+      ]
+    },
+    {
+      "file": "assets/chart/tradingview_logo_crop.png",
+      "description": "TradingView logo from the lower-left of the chart.",
+      "source_box_xyxy": [
+        96,
+        631,
+        145,
+        664
+      ],
+      "size_px": [
+        49,
+        33
+      ]
+    },
+    {
+      "file": "assets/chart/chart_bottom_controls.png",
+      "description": "Small chart control buttons near the bottom-center.",
+      "source_box_xyxy": [
+        779,
+        686,
+        896,
+        726
+      ],
+      "size_px": [
+        117,
+        40
+      ]
+    },
+    {
+      "file": "assets/chart/chart_right_side_icons.png",
+      "description": "Slim icon area to the right of the chart/market header.",
+      "source_box_xyxy": [
+        1540,
+        200,
+        1598,
+        701
+      ],
+      "size_px": [
+        58,
+        501
+      ]
+    },
+    {
+      "file": "assets/transparent_overlays/chart_candles_volume_transparent.png",
+      "description": "Transparent overlay containing mainly the chart candles, volume bars, and blue price line. Useful for compositing over your own chart background in Remotion.",
+      "source_box_xyxy": [
+        88,
+        242,
+        1447,
+        660
+      ],
+      "size_px": [
+        1359,
+        418
+      ],
+      "processing": "Dark low-saturation background pixels removed."
+    },
+    {
+      "file": "assets/transparent_overlays/chart_grid_clean_approx.png",
+      "description": "Clean approximate dark chart grid background without candles/volume. Pair with chart_candles_volume_transparent.png for compositing.",
+      "source_box_xyxy": null,
+      "size_px": [
+        1359,
+        418
+      ],
+      "processing": "Generated approximation based on the screenshot chart panel colors/grid."
+    },
+    {
+      "file": "assets/components/positions_tabs.png",
+      "description": "Positions/History tabs.",
+      "source_box_xyxy": [
+        88,
+        707,
+        205,
+        753
+      ],
+      "size_px": [
+        117,
+        46
+      ]
+    },
+    {
+      "file": "assets/components/positions_empty_state_full.png",
+      "description": "Empty positions mascot plus \"No open positions\" text.",
+      "source_box_xyxy": [
+        760,
+        835,
+        922,
+        975
+      ],
+      "size_px": [
+        162,
+        140
+      ]
+    },
+    {
+      "file": "assets/icons/positions_empty_mascot.png",
+      "description": "Sleeping blue/pink mascot from the empty positions state.",
+      "source_box_xyxy": [
+        811,
+        844,
+        874,
+        920
+      ],
+      "size_px": [
+        63,
+        76
+      ]
+    },
+    {
+      "file": "assets/components/positions_fun_pro_toggle.png",
+      "description": "Fun/Pro mode toggle in positions area.",
+      "source_box_xyxy": [
+        1464,
+        710,
+        1586,
+        748
+      ],
+      "size_px": [
+        122,
+        38
+      ]
+    },
+    {
+      "file": "assets/right_panel/order_tabs_up_down.png",
+      "description": "Up/Down order direction tabs.",
+      "source_box_xyxy": [
+        1620,
+        84,
+        2040,
+        136
+      ],
+      "size_px": [
+        420,
+        52
+      ]
+    },
+    {
+      "file": "assets/right_panel/order_tab_up_selected.png",
+      "description": "Selected blue Up tab.",
+      "source_box_xyxy": [
+        1620,
+        86,
+        1830,
+        131
+      ],
+      "size_px": [
+        210,
+        45
+      ]
+    },
+    {
+      "file": "assets/right_panel/order_tab_down.png",
+      "description": "Dark Down tab.",
+      "source_box_xyxy": [
+        1830,
+        86,
+        2040,
+        136
+      ],
+      "size_px": [
+        210,
+        50
+      ]
+    },
+    {
+      "file": "assets/right_panel/order_size_input.png",
+      "description": "Order size input and max-size row.",
+      "source_box_xyxy": [
+        1620,
+        153,
+        2038,
+        239
+      ],
+      "size_px": [
+        418,
+        86
+      ]
+    },
+    {
+      "file": "assets/right_panel/order_size_percent_buttons.png",
+      "description": "Order size percentage shortcut buttons.",
+      "source_box_xyxy": [
+        1620,
+        247,
+        2038,
+        288
+      ],
+      "size_px": [
+        418,
+        41
+      ]
+    },
+    {
+      "file": "assets/right_panel/leverage_slider_x20.png",
+      "description": "x20 leverage slider.",
+      "source_box_xyxy": [
+        1620,
+        305,
+        2038,
+        362
+      ],
+      "size_px": [
+        418,
+        57
+      ]
+    },
+    {
+      "file": "assets/right_panel/take_profit_toggle.png",
+      "description": "Take Profit toggle row.",
+      "source_box_xyxy": [
+        1619,
+        381,
+        1845,
+        411
+      ],
+      "size_px": [
+        226,
+        30
+      ]
+    },
+    {
+      "file": "assets/right_panel/stop_loss_toggle.png",
+      "description": "Stop Loss toggle row.",
+      "source_box_xyxy": [
+        1619,
+        417,
+        1845,
+        448
+      ],
+      "size_px": [
+        226,
+        31
+      ]
+    },
+    {
+      "file": "assets/right_panel/smash_jup_up_button.png",
+      "description": "Main blue “Smash JUP Up!” order button.",
+      "source_box_xyxy": [
+        1620,
+        473,
+        2038,
+        529
+      ],
+      "size_px": [
+        418,
+        56
+      ]
+    },
+    {
+      "file": "assets/icons/smash_button_jup_icon.png",
+      "description": "Small JUP icon inside the Smash button.",
+      "source_box_xyxy": [
+        1807,
+        484,
+        1837,
+        513
+      ],
+      "size_px": [
+        30,
+        29
+      ]
+    },
+    {
+      "file": "assets/right_panel/estimated_prices_section.png",
+      "description": "Estimated market/open/liquidation/fee detail rows.",
+      "source_box_xyxy": [
+        1619,
+        552,
+        2040,
+        712
+      ],
+      "size_px": [
+        421,
+        160
+      ]
+    },
+    {
+      "file": "assets/right_panel/deposit_withdraw_buttons.png",
+      "description": "Deposit and Withdraw buttons from the right panel.",
+      "source_box_xyxy": [
+        1620,
+        747,
+        2040,
+        790
+      ],
+      "size_px": [
+        420,
+        43
+      ]
+    },
+    {
+      "file": "assets/right_panel/perps_overview_card.png",
+      "description": "Perps overview card with balance and unrealized PNL.",
+      "source_box_xyxy": [
+        1619,
+        813,
+        2040,
+        906
+      ],
+      "size_px": [
+        421,
+        93
+      ]
+    },
+    {
+      "file": "asset_contact_sheet.png",
+      "description": "Visual contact sheet previewing the exported PNG assets.",
+      "source_box_xyxy": null,
+      "size_px": [
+        1680,
+        3780
+      ]
+    }
+  ]
+}

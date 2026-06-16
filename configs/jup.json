@@ -1,0 +1,40 @@
+{
+  "name": "Jupiter",
+  "ticker": "JUP",
+  "pair": "JUP-USDC",
+  "sub": "Jupiter",
+  "leverage": "20x",
+  "chartTf": "1m",
+
+  "duration": 15,
+  "timeframe": "1m",
+  "language": "en",
+
+  "_comment": "Desktop JUP demo, gentle wave in the $0.15-0.21 band so the live chart + position Last Price + the baked header price ($0.1933) all stay coherent. allowConsolidation:true since a perp moves gently.",
+
+  "history": {
+    "launchMcap": 0.15,
+    "candleCount": 70,
+    "pattern": [
+      { "frac": 0.00, "mcap": 0.150 },
+      { "frac": 0.20, "mcap": 0.168 },
+      { "frac": 0.38, "mcap": 0.186 },
+      { "frac": 0.52, "mcap": 0.178 },
+      { "frac": 0.70, "mcap": 0.196 },
+      { "frac": 0.85, "mcap": 0.190 },
+      { "frac": 1.00, "mcap": 0.188 }
+    ]
+  },
+
+  "livePump": {
+    "anchors": [
+      { "frac": 0.00, "mult": 1.00 },
+      { "frac": 0.40, "mult": 1.04 },
+      { "frac": 0.70, "mult": 1.09 },
+      { "frac": 1.00, "mult": 1.06 }
+    ]
+  },
+
+  "poolLiquidity": 8000000,
+  "allowConsolidation": true
+}

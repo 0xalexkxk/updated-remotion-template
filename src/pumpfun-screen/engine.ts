@@ -544,7 +544,7 @@ export function buildTimeline(data: ChartData, cfg: EngineConfig): FrameView[] {
       // Entry marker — anchor to ~92% from the right edge so it stays at the
       // far left of the visible chart regardless of camera pan.
       entry: { mcap: launchMcap, vx: viewCount * 0.92 },
-      tfLabel: "1分钟",
+      tfLabel: "1m",
       axisTimes,
       tape,
       mcapPulse,

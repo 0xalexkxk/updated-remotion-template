@@ -19,7 +19,7 @@ export const { DURATION } = playbackWindow(data, FPS);
 
 // ── Language ──────────────────────────────────────────────────────────
 // make.mjs rewrites this single line to switch the whole UI language.
-const LANG: "en" | "zh" = "zh";
+const LANG: "en" | "zh" = "en";
 
 const LABELS = {
   en: {
@@ -62,10 +62,10 @@ const LABELS = {
 
 // ── Per-token framing (driven by the active.json the engine renders) ──
 // make.mjs can rewrite PAIR / SUB / LEV to match the config.
-const PAIR = "BTC-USDC";
-const SUB = "Bitcoin";
-const LEV = "40x";
-const TF = "15m";
+const PAIR = "JUP-USDC";
+const SUB = "Jupiter";
+const LEV = "20x";
+const TF = "1m";
 
 export const VibeScreen: React.FC = () => {
   const frame = useCurrentFrame();

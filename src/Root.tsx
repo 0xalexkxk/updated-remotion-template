@@ -1,6 +1,7 @@
 import React from "react";
 import { Composition, Folder, Still } from "remotion";
 import { vibeScreenMeta } from "./vibe-screen/VibeScreen";
+import { vibeDesktopMeta } from "./vibe-desktop/VibeDesktop";
 import { CARD_H, CARD_W } from "./vibe-cards/shared";
 import { LiquidationMapCard } from "./vibe-cards/LiquidationMapCard";
 import { BigLiquidationCard } from "./vibe-cards/BigLiquidationCard";
@@ -28,6 +29,14 @@ export const RemotionRoot: React.FC = () => {
         fps={vibeScreenMeta.fps}
         width={vibeScreenMeta.width}
         height={vibeScreenMeta.height}
+      />
+      <Composition
+        id={vibeDesktopMeta.id}
+        component={vibeDesktopMeta.component}
+        durationInFrames={vibeDesktopMeta.durationInFrames}
+        fps={vibeDesktopMeta.fps}
+        width={vibeDesktopMeta.width}
+        height={vibeDesktopMeta.height}
       />
       <Folder name="vibe-cards">
         <Still
