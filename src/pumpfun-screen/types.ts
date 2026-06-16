@@ -97,4 +97,10 @@ export interface FrameView {
 export interface EngineConfig {
   totalFrames: number;
   fps: number;
+  /** Desktop perp charts don't auto-zoom/pan — a stable framing matches the
+   *  real Vibe chart. When true, the camera holds zoom=1, pan=0 throughout. */
+  stableCamera?: boolean;
+  /** Override the resting candle count (default 72). Desktop wants a fuller,
+   *  wider view that hugs the right edge. */
+  baseView?: number;
 }

@@ -10,7 +10,7 @@ import {
 import { buildTimeline, playbackWindow } from "../pumpfun-screen/engine";
 import type { ChartData } from "../pumpfun-screen/types";
 import rawData from "../pumpfun-screen/data/active.json";
-import { C, FONT_READY, FPS } from "../vibe-screen/theme";
+import { C, FONT_READY, FONT_UI, FPS } from "../vibe-screen/theme";
 import { VibeChart } from "../vibe-screen/VibeChart";
 import { DesktopPositions, type PositionData } from "./DesktopPositions";
 
@@ -45,7 +45,7 @@ export const VibeDesktop: React.FC = () => {
   }, [handle]);
 
   const timeline = useMemo(
-    () => buildTimeline(data, { totalFrames: DURATION, fps: FPS }),
+    () => buildTimeline(data, { totalFrames: DURATION, fps: FPS, stableCamera: true, baseView: 95 }),
     [],
   );
   const view = timeline[Math.min(frame, timeline.length - 1)];
@@ -53,6 +53,10 @@ export const VibeDesktop: React.FC = () => {
   // Live position: entry/size/liq fixed at clip start; last/PnL track the price.
   const entry = timeline[0].liveMcap;
   const last = view.liveMcap;
+  // Smoothed price direction (~0.4s lookback) so the header colour/arrow don't
+  // flicker frame-to-frame: up → blue + ▲, down → pink + ▼.
+  const lookback = timeline[Math.max(0, frame - 24)].liveMcap;
+  const dirUp = last >= lookback;
   const sizeTokens = (POS.marginUsd * POS.leverage) / entry;
   const liqPrice =
     POS.side === "long"
@@ -100,9 +104,39 @@ export const VibeDesktop: React.FC = () => {
         />
       </div>
 
-      {/* Live open position over the (otherwise empty) positions panel.
-          The baked header price ($0.003937) stays — chart + position run in the
-          same band so it reads coherently. */}
+      {/* Live header price — covers the baked price (slot scraped at
+          x359,y130,w96,h27, 18px/700). Header bg = app bg, so the cover is
+          seamless. Blue + ▲ when rising, pink + ▼ when falling. */}
+      <div
+        style={{
+          position: "absolute",
+          left: 357,
+          top: 127,
+          width: 134,
+          height: 33,
+          background: C.bg,
+          display: "flex",
+          alignItems: "center",
+          gap: 5,
+        }}
+      >
+        <span
+          style={{
+            color: dirUp ? C.blue : C.pink,
+            fontFamily: FONT_UI,
+            fontSize: 19,
+            fontWeight: 700,
+            fontVariantNumeric: "tabular-nums",
+          }}
+        >
+          ${last < 1 ? last.toFixed(6) : last.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}
+        </span>
+        <span style={{ color: dirUp ? C.blue : C.pink, fontSize: 13, lineHeight: 1 }}>
+          {dirUp ? "▲" : "▼"}
+        </span>
+      </div>
+
+      {/* Live open position over the (otherwise empty) positions panel. */}
       <DesktopPositions box={POS_BOX} pos={pos} />
     </AbsoluteFill>
   );

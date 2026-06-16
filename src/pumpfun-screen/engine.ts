@@ -270,7 +270,10 @@ export function buildTimeline(data: ChartData, cfg: EngineConfig): FrameView[] {
 
   // ---- Camera: same 4-gesture thumb as before, applied as a deviation from
   // the auto-fit framing (zoom multiplies the fit view, pan scrolls it).
-  const camera = buildCamera({ totalFrames, fps });
+  // Desktop perp charts hold still — stableCamera returns a neutral track.
+  const camera = cfg.stableCamera
+    ? new Array(totalFrames).fill({ zoom: 1, pan: 0 })
+    : buildCamera({ totalFrames, fps });
   const RIGHT_GAP = 5; // empty slots kept to the right of the live edge
   const BASE_GOD_X = 5; // resting offset of the live edge from the right edge
 
@@ -383,8 +386,8 @@ export function buildTimeline(data: ChartData, cfg: EngineConfig): FrameView[] {
     // Vibe skin: ~70 fat, clearly-readable candles (a "15m" perp-chart look)
     // rather than the pump.fun skin's dense 240-candle history. The recent
     // window is what shows; long pre-pump history is cropped to keep candles fat.
-    const BASE_VIEW = 72;
-    const viewCount = Math.max(48, Math.min(120, Math.round(BASE_VIEW * cam.zoom)));
+    const BASE_VIEW = cfg.baseView ?? 72;
+    const viewCount = Math.max(48, Math.min(180, Math.round(BASE_VIEW * cam.zoom)));
     const godX = Math.max(
       2,
       Math.min(Math.max(2, viewCount - 4), BASE_GOD_X + cam.pan),
