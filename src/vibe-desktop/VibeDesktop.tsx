@@ -138,21 +138,12 @@ export const VibeDesktop: React.FC = () => {
         </span>
       </div>
 
-      {/* TradingView attribution logo — bottom-left of the chart (my chart
-          overlay had covered the baked one). White monogram like the real one. */}
-      <svg
-        width={40}
-        height={24}
-        viewBox="0 0 45 24"
-        style={{ position: "absolute", left: 78, top: 632 }}
-        fill="#DBDCE1"
-        opacity={0.92}
-      >
-        <rect x={0} y={0} width={22} height={5} rx={0.6} />
-        <rect x={7.5} y={5} width={7} height={16} rx={0.6} />
-        <polygon points="32,0 39,0 31,21 24,21" />
-        <circle cx={36.5} cy={3.2} r={3.2} />
-      </svg>
+      {/* TradingView attribution logo — bottom-left of the chart (the user's
+          sticker-style mark; its white outline reads on the dark chart). */}
+      <Img
+        src={staticFile("vibe-desktop/tv-logo.png")}
+        style={{ position: "absolute", left: 70, top: 622, width: 52, height: 52, objectFit: "contain" }}
+      />
 
       {/* Token ticker strip scrolling left at the real ~30px/s. */}
       <TokenMarquee />
