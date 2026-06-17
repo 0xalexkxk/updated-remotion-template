@@ -29,6 +29,9 @@ export const VibeChart: React.FC<{
   volFrac?: number;
   /** Top inset for the candle area (default 44; desktop uses ~8). */
   topInset?: number;
+  /** Right price-axis gutter (px). When >0, draws ladder labels + a live price
+   *  tag on the right (desktop), and candles stop before it. */
+  axisW?: number;
 }> = ({
   view,
   width,
@@ -40,10 +43,13 @@ export const VibeChart: React.FC<{
   showLiveLine = true,
   volFrac = 0.2,
   topInset = 44,
+  axisW = 0,
 }) => {
   const plotL = PAD_L;
   const plotR = width - PAD_R;
-  const plotW = plotR - plotL;
+  // Candles/grid/volume occupy everything left of the price-axis gutter.
+  const candR = plotR - axisW;
+  const plotW = candR - plotL;
 
   // Vertical split: candles get the top, volume bars the bottom strip.
   const volH = Math.round(height * volFrac);
@@ -51,7 +57,9 @@ export const VibeChart: React.FC<{
   const candBottom = height - volH - 8;
   const candH = candBottom - candTop;
 
-  const xOf = (vx: number) => plotR - (vx / view.viewCount) * plotW;
+  const xOf = (vx: number) => candR - (vx / view.viewCount) * plotW;
+  const axisLabel = (v: number) =>
+    v < 1 ? v.toFixed(6) : v.toLocaleString("en-US", { minimumFractionDigits: 4, maximumFractionDigits: 4 });
   const yOf = (v: number) =>
     interpolate(v, [view.scaleMin, view.scaleMax], [candBottom, candTop], {
       extrapolateLeft: "clamp",
@@ -93,7 +101,7 @@ export const VibeChart: React.FC<{
       {/* candles */}
       {view.candles.map((cd, i) => {
         const x = xOf(cd.x);
-        if (x < plotL - cw || x > plotR + cw) return null;
+        if (x < plotL - cw || x > candR + cw) return null;
         const up = cd.c >= cd.o;
         const col = up ? C.blue : C.pink;
         const yH = yOf(cd.h);
@@ -113,7 +121,7 @@ export const VibeChart: React.FC<{
       {/* volume bars */}
       {view.candles.map((cd, i) => {
         const x = xOf(cd.x);
-        if (x < plotL - cw || x > plotR + cw) return null;
+        if (x < plotL - cw || x > candR + cw) return null;
         const up = cd.c >= cd.o;
         const col = up ? C.blue : C.pink;
         const h = Math.max(2, (vols[i] / maxVol) * (volH - 6));
@@ -132,11 +140,11 @@ export const VibeChart: React.FC<{
         );
       })}
 
-      {/* live price dashed line + tag */}
+      {/* live price dashed line */}
       {showLiveLine && (
         <line
           x1={plotL}
-          x2={plotR}
+          x2={candR}
           y1={liveY}
           y2={liveY}
           stroke={liveColor}
@@ -144,6 +152,28 @@ export const VibeChart: React.FC<{
           strokeDasharray="6 6"
           opacity={0.85}
         />
+      )}
+
+      {/* right price axis — evenly spaced labels + live price tag (desktop) */}
+      {axisW > 0 && (
+        <g>
+          {[0, 1, 2, 3, 4, 5, 6].map((i) => {
+            const y = candTop + (candH * i) / 6;
+            const v = view.scaleMax - ((view.scaleMax - view.scaleMin) * i) / 6;
+            return (
+              <text key={i} x={candR + 12} y={y + 5} fill={C.textMute} fontFamily={FONT_UI} fontSize={14} fontWeight={500}>
+                {axisLabel(v)}
+              </text>
+            );
+          })}
+          {/* live price tag */}
+          <g transform={`translate(${candR + 4}, ${liveY})`}>
+            <rect x={0} y={-11} width={axisW - 8} height={22} rx={4} fill={liveColor} />
+            <text x={(axisW - 8) / 2} y={5} fill="#0A0E1F" fontFamily={FONT_UI} fontSize={14} fontWeight={700} textAnchor="middle">
+              {axisLabel(view.liveMcap)}
+            </text>
+          </g>
+        </g>
       )}
 
       {/* pair · timeframe label */}

@@ -35,9 +35,11 @@ export const DH = 1072;
 // so the chrome carries the real font, colors, header stats, and layout.
 const REF = "vibe-desktop/live-baseplate@2x.png";
 
-// Live chart candle area = the real chart canvas box minus the right price
-// axis (scraped chartCanvas [73,212,1466,456]; axis ≈ last 100px).
-const PLOT = { left: 76, top: 214, width: 1356, height: 448 };
+// Live chart = the full real chart canvas box [73,212,1466,456] — we cover it
+// entirely (navy bg + candles + our own right price axis), so no baked black
+// strip or stale price tag shows through.
+const PLOT = { left: 73, top: 214, width: 1544, height: 452 };
+const CHART_AXIS_W = 132; // right price-axis gutter (covers the baked axis strip to ~x1612)
 
 export const VibeDesktop: React.FC = () => {
   const frame = useCurrentFrame();
@@ -100,9 +102,10 @@ export const VibeDesktop: React.FC = () => {
           tfLabel=""
           showLabel={false}
           showGrid
-          showLiveLine={false}
+          showLiveLine
           volFrac={0.18}
           topInset={6}
+          axisW={CHART_AXIS_W}
         />
       </div>
 
