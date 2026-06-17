@@ -24,7 +24,7 @@ export const { DURATION } = playbackWindow(data, FPS);
 const POS = { side: "long" as const, leverage: 20, marginUsd: 5 };
 // Positions-panel interior box (covers the live "Connect wallet to view
 // positions" empty state). Width kept clear of the right "Connect wallet" card.
-const POS_BOX = { left: 20, top: 748, width: 1500, height: 290 };
+const POS_BOX = { left: 14, top: 748, width: 1525, height: 290 };
 
 // Native source size of the JUP reference (1:1 coordinate mapping with the
 // manifest, so every asset box maps directly with no scaling math).
