@@ -1,0 +1,43 @@
+{
+  "name": "Le gros chaton",
+  "ticker": "Chaton",
+  "avatar": "chaton-avatar.jpeg",
+
+  "duration": 14,
+  "timeframe": "1m",
+  "language": "en",
+
+  "_comment": "10.8x pump $76K → $820K (wick to ~$1.1M). Wide-zoom dexscreener full story: launch ~13:00 at ~$25K, ramp with chop and a hump to ~$200K mid-afternoon, pullback/grind back to a ~$76K base, then the explosive live god candle to the $820K peak (dramatic wick to ~$1.1M) before dumping toward the current ~$511K.",
+
+  "history": {
+    "launchMcap": 25000,
+    "candleCount": 220,
+    "pattern": [
+      { "frac": 0.00, "mcap": 25000 },
+      { "frac": 0.12, "mcap": 60000 },
+      { "frac": 0.22, "mcap": 110000 },
+      { "frac": 0.30, "mcap": 80000 },
+      { "frac": 0.42, "mcap": 120000 },
+      { "frac": 0.54, "mcap": 90000 },
+      { "frac": 0.66, "mcap": 70000 },
+      { "frac": 0.78, "mcap": 85000 },
+      { "frac": 0.90, "mcap": 72000 },
+      { "frac": 1.00, "mcap": 76000 }
+    ]
+  },
+
+  "livePump": {
+    "anchors": [
+      { "frac": 0.00, "mult": 1.00 },
+      { "frac": 0.15, "mult": 2.20 },
+      { "frac": 0.30, "mult": 1.80 },
+      { "frac": 0.50, "mult": 5.50 },
+      { "frac": 0.68, "mult": 8.50 },
+      { "frac": 0.82, "mult": 10.80 },
+      { "frac": 1.00, "mult": 9.60 }
+    ]
+  },
+
+  "poolLiquidity": 400000,
+  "dramaticCandle": true
+}

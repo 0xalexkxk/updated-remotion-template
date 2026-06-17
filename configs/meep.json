@@ -1,0 +1,42 @@
+{
+  "name": "Meep Cat",
+  "ticker": "MEEP",
+  "avatar": "meep-avatar.jpg",
+
+  "duration": 18,
+  "timeframe": "15m",
+  "language": "en",
+
+  "_comment": "29.4x pump $15K -> $441K ATH (close shown 430.67K on PumpSwap/dexscreener 15m). Wide-zoom full story: months of dead flat at the ~$15K launch floor (Apr-Jun), then early runners wake it up, then the explosive live god candle ripping to $441K with a violent dump-to-$160K-and-recover wick mid-candle before the final push to the ATH.",
+
+  "history": {
+    "launchMcap": 15000,
+    "candleCount": 220,
+    "pattern": [
+      { "frac": 0.00, "mcap": 15000 },
+      { "frac": 0.40, "mcap": 15500 },
+      { "frac": 0.60, "mcap": 17000 },
+      { "frac": 0.72, "mcap": 22000 },
+      { "frac": 0.82, "mcap": 38000 },
+      { "frac": 0.90, "mcap": 62000 },
+      { "frac": 0.96, "mcap": 92000 },
+      { "frac": 1.00, "mcap": 120000 }
+    ]
+  },
+
+  "livePump": {
+    "anchors": [
+      { "frac": 0.00, "mult": 1.00 },
+      { "frac": 0.15, "mult": 2.60 },
+      { "frac": 0.28, "mult": 1.55 },
+      { "frac": 0.45, "mult": 1.35 },
+      { "frac": 0.60, "mult": 2.10 },
+      { "frac": 0.75, "mult": 1.95 },
+      { "frac": 0.88, "mult": 3.00 },
+      { "frac": 1.00, "mult": 3.675 }
+    ]
+  },
+
+  "poolLiquidity": 320000,
+  "dramaticCandle": false
+}

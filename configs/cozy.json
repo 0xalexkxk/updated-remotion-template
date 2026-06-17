@@ -1,0 +1,43 @@
+{
+  "name": "Cozyville",
+  "ticker": "COZY",
+  "avatar": "cozy-avatar.jpg",
+
+  "duration": 15,
+  "timeframe": "1m",
+  "language": "en",
+
+  "_comment": "3.75x pump $56K → $210K. Wide-zoom dexscreener full story: launch ~14:00 at ~$25K, early chop up to ~$60K then pullback, long overnight grind, slow climb back to ~$56K base, then the explosive live god candle to $210K peak with a dramatic dump/recover wick.",
+
+  "history": {
+    "launchMcap": 22000,
+    "candleCount": 220,
+    "pattern": [
+      { "frac": 0.00, "mcap": 22000 },
+      { "frac": 0.12, "mcap": 30000 },
+      { "frac": 0.22, "mcap": 60000 },
+      { "frac": 0.30, "mcap": 45000 },
+      { "frac": 0.42, "mcap": 50000 },
+      { "frac": 0.55, "mcap": 42000 },
+      { "frac": 0.68, "mcap": 48000 },
+      { "frac": 0.80, "mcap": 52000 },
+      { "frac": 0.92, "mcap": 54000 },
+      { "frac": 1.00, "mcap": 56000 }
+    ]
+  },
+
+  "livePump": {
+    "anchors": [
+      { "frac": 0.00, "mult": 1.00 },
+      { "frac": 0.15, "mult": 1.65 },
+      { "frac": 0.30, "mult": 1.40 },
+      { "frac": 0.50, "mult": 2.50 },
+      { "frac": 0.68, "mult": 3.30 },
+      { "frac": 0.82, "mult": 3.75 },
+      { "frac": 1.00, "mult": 3.57 }
+    ]
+  },
+
+  "poolLiquidity": 300000,
+  "dramaticCandle": true
+}

@@ -1,0 +1,45 @@
+{
+  "name": "Algo Pub",
+  "ticker": "ALGOPUB",
+  "avatar": "algopub-avatar.jpg",
+
+  "duration": 18,
+  "timeframe": "15m",
+  "language": "en",
+
+  "_comment": "14.1x pump $36K -> $509K ATH (close shown 359.71K on PumpSwap/dexscreener 15m). Wide-zoom full story: launch at $36K, fast initial runner to ~$120K, pullback + accumulation chop in the $80K-$130K band, slow grind up to a ~$135K pre-breakout base, then the explosive live god candle ripping to the $509K ATH peak.",
+
+  "history": {
+    "launchMcap": 36000,
+    "candleCount": 200,
+    "pattern": [
+      { "frac": 0.00, "mcap": 36000 },
+      { "frac": 0.06, "mcap": 72000 },
+      { "frac": 0.12, "mcap": 122000 },
+      { "frac": 0.18, "mcap": 88000 },
+      { "frac": 0.28, "mcap": 105000 },
+      { "frac": 0.40, "mcap": 80000 },
+      { "frac": 0.52, "mcap": 98000 },
+      { "frac": 0.64, "mcap": 90000 },
+      { "frac": 0.76, "mcap": 112000 },
+      { "frac": 0.88, "mcap": 125000 },
+      { "frac": 1.00, "mcap": 135000 }
+    ]
+  },
+
+  "livePump": {
+    "anchors": [
+      { "frac": 0.00, "mult": 1.00 },
+      { "frac": 0.12, "mult": 1.40 },
+      { "frac": 0.22, "mult": 1.22 },
+      { "frac": 0.40, "mult": 2.05 },
+      { "frac": 0.55, "mult": 2.65 },
+      { "frac": 0.70, "mult": 2.38 },
+      { "frac": 0.85, "mult": 3.10 },
+      { "frac": 1.00, "mult": 3.77 }
+    ]
+  },
+
+  "poolLiquidity": 320000,
+  "dramaticCandle": false
+}

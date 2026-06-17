@@ -1,0 +1,43 @@
+{
+  "name": "frags.fun Game",
+  "ticker": "FRAG",
+  "avatar": "frag-avatar.jpg",
+
+  "duration": 14,
+  "timeframe": "1m",
+  "language": "en",
+
+  "_comment": "4.37x pump $284K → $1.24M (wick to ~$1.5M). Wide-zoom dexscreener full story: morning launch ~$80K, ramp with chop through 06:00, climb to ~$750K by noon, pullback/chop $650-800K, then the explosive live god candle to the $1.24M peak with a dramatic dump/recover wick.",
+
+  "history": {
+    "launchMcap": 60000,
+    "candleCount": 220,
+    "pattern": [
+      { "frac": 0.00, "mcap": 60000 },
+      { "frac": 0.12, "mcap": 120000 },
+      { "frac": 0.24, "mcap": 90000 },
+      { "frac": 0.36, "mcap": 160000 },
+      { "frac": 0.48, "mcap": 240000 },
+      { "frac": 0.58, "mcap": 200000 },
+      { "frac": 0.70, "mcap": 280000 },
+      { "frac": 0.82, "mcap": 240000 },
+      { "frac": 0.92, "mcap": 270000 },
+      { "frac": 1.00, "mcap": 284000 }
+    ]
+  },
+
+  "livePump": {
+    "anchors": [
+      { "frac": 0.00, "mult": 1.00 },
+      { "frac": 0.15, "mult": 1.70 },
+      { "frac": 0.30, "mult": 1.45 },
+      { "frac": 0.50, "mult": 2.70 },
+      { "frac": 0.68, "mult": 3.70 },
+      { "frac": 0.82, "mult": 4.37 },
+      { "frac": 1.00, "mult": 4.05 }
+    ]
+  },
+
+  "poolLiquidity": 600000,
+  "dramaticCandle": true
+}

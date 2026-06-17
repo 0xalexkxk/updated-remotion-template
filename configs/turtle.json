@@ -1,0 +1,44 @@
+{
+  "name": "TheMisterTurtle",
+  "ticker": "TURTLE",
+  "avatar": "turtle-avatar.jpg",
+
+  "duration": 15,
+  "timeframe": "1m",
+  "language": "en",
+
+  "_comment": "4.3x pump $217K → $924K. Wide-zoom dexscreener full story: launch spike to ~$220K at 19:00, drop to ~$100K, long overnight chop $100K-$200K, slow ramp back to ~$217K, then the explosive live god candle to $924K peak with a dramatic dump/recover wick.",
+
+  "history": {
+    "launchMcap": 40000,
+    "candleCount": 220,
+    "pattern": [
+      { "frac": 0.00, "mcap": 40000 },
+      { "frac": 0.04, "mcap": 220000 },
+      { "frac": 0.10, "mcap": 110000 },
+      { "frac": 0.22, "mcap": 150000 },
+      { "frac": 0.34, "mcap": 120000 },
+      { "frac": 0.46, "mcap": 110000 },
+      { "frac": 0.58, "mcap": 140000 },
+      { "frac": 0.70, "mcap": 175000 },
+      { "frac": 0.82, "mcap": 160000 },
+      { "frac": 0.92, "mcap": 200000 },
+      { "frac": 1.00, "mcap": 217000 }
+    ]
+  },
+
+  "livePump": {
+    "anchors": [
+      { "frac": 0.00, "mult": 1.00 },
+      { "frac": 0.15, "mult": 1.70 },
+      { "frac": 0.30, "mult": 1.45 },
+      { "frac": 0.50, "mult": 2.60 },
+      { "frac": 0.68, "mult": 3.60 },
+      { "frac": 0.82, "mult": 4.26 },
+      { "frac": 1.00, "mult": 3.90 }
+    ]
+  },
+
+  "poolLiquidity": 450000,
+  "dramaticCandle": true
+}
