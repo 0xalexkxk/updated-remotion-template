@@ -14,6 +14,7 @@ import { C, FONT_READY, FONT_UI, FPS } from "../vibe-screen/theme";
 import { VibeChart } from "../vibe-screen/VibeChart";
 import { DesktopPositions, type PositionData } from "./DesktopPositions";
 import { FrogHealth } from "./FrogHealth";
+import { TokenMarquee } from "./TokenMarquee";
 
 const data = rawData as ChartData;
 export const { DURATION } = playbackWindow(data, FPS);
@@ -136,6 +137,9 @@ export const VibeDesktop: React.FC = () => {
           {dirUp ? "▲" : "▼"}
         </span>
       </div>
+
+      {/* Token ticker strip scrolling left at the real ~30px/s. */}
+      <TokenMarquee />
 
       {/* Idle-animated frog mascot + health-bar glow (top-left). */}
       <FrogHealth />

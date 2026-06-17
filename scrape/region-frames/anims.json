@@ -1,0 +1,163 @@
+[
+  {
+    "tag": "BUTTON",
+    "cls": "flex shrink-0 items-center gap-1 rounded",
+    "transition": "all",
+    "dur": "0.15s",
+    "timing": "cubic-bezier(0.4, 0, 0.2, 1)"
+  },
+  {
+    "tag": "SPAN",
+    "cls": "transition-colors text-[#737196]",
+    "transition": "color, background-color, border-color, text-decoration-color, fill, stroke",
+    "dur": "0.15s",
+    "timing": "cubic-bezier(0.4, 0, 0.2, 1)"
+  },
+  {
+    "tag": "SPAN",
+    "cls": "text-white transition-colors",
+    "transition": "color, background-color, border-color, text-decoration-color, fill, stroke",
+    "dur": "0.15s",
+    "timing": "cubic-bezier(0.4, 0, 0.2, 1)"
+  },
+  {
+    "tag": "BUTTON",
+    "cls": "flex shrink-0 items-center gap-1 rounded",
+    "transition": "all",
+    "dur": "0.15s",
+    "timing": "cubic-bezier(0.4, 0, 0.2, 1)"
+  },
+  {
+    "tag": "SPAN",
+    "cls": "transition-colors text-[#737196]",
+    "transition": "color, background-color, border-color, text-decoration-color, fill, stroke",
+    "dur": "0.15s",
+    "timing": "cubic-bezier(0.4, 0, 0.2, 1)"
+  },
+  {
+    "tag": "SPAN",
+    "cls": "text-white transition-colors",
+    "transition": "color, background-color, border-color, text-decoration-color, fill, stroke",
+    "dur": "0.15s",
+    "timing": "cubic-bezier(0.4, 0, 0.2, 1)"
+  },
+  {
+    "tag": "BUTTON",
+    "cls": "flex shrink-0 items-center gap-1 rounded",
+    "transition": "all",
+    "dur": "0.15s",
+    "timing": "cubic-bezier(0.4, 0, 0.2, 1)"
+  },
+  {
+    "tag": "SPAN",
+    "cls": "transition-colors text-[#737196]",
+    "transition": "color, background-color, border-color, text-decoration-color, fill, stroke",
+    "dur": "0.15s",
+    "timing": "cubic-bezier(0.4, 0, 0.2, 1)"
+  },
+  {
+    "tag": "SPAN",
+    "cls": "text-white transition-colors",
+    "transition": "color, background-color, border-color, text-decoration-color, fill, stroke",
+    "dur": "0.15s",
+    "timing": "cubic-bezier(0.4, 0, 0.2, 1)"
+  },
+  {
+    "tag": "BUTTON",
+    "cls": "flex shrink-0 items-center gap-1 rounded",
+    "transition": "all",
+    "dur": "0.15s",
+    "timing": "cubic-bezier(0.4, 0, 0.2, 1)"
+  },
+  {
+    "tag": "SPAN",
+    "cls": "transition-colors text-[#737196]",
+    "transition": "color, background-color, border-color, text-decoration-color, fill, stroke",
+    "dur": "0.15s",
+    "timing": "cubic-bezier(0.4, 0, 0.2, 1)"
+  },
+  {
+    "tag": "SPAN",
+    "cls": "text-white transition-colors",
+    "transition": "color, background-color, border-color, text-decoration-color, fill, stroke",
+    "dur": "0.15s",
+    "timing": "cubic-bezier(0.4, 0, 0.2, 1)"
+  },
+  {
+    "tag": "BUTTON",
+    "cls": "flex shrink-0 items-center gap-1 rounded",
+    "transition": "all",
+    "dur": "0.15s",
+    "timing": "cubic-bezier(0.4, 0, 0.2, 1)"
+  },
+  {
+    "tag": "SPAN",
+    "cls": "transition-colors text-[#737196]",
+    "transition": "color, background-color, border-color, text-decoration-color, fill, stroke",
+    "dur": "0.15s",
+    "timing": "cubic-bezier(0.4, 0, 0.2, 1)"
+  },
+  {
+    "tag": "SPAN",
+    "cls": "text-white transition-colors",
+    "transition": "color, background-color, border-color, text-decoration-color, fill, stroke",
+    "dur": "0.15s",
+    "timing": "cubic-bezier(0.4, 0, 0.2, 1)"
+  },
+  {
+    "tag": "BUTTON",
+    "cls": "flex shrink-0 items-center gap-1 rounded",
+    "transition": "all",
+    "dur": "0.15s",
+    "timing": "cubic-bezier(0.4, 0, 0.2, 1)"
+  },
+  {
+    "tag": "SPAN",
+    "cls": "transition-colors text-[#737196]",
+    "transition": "color, background-color, border-color, text-decoration-color, fill, stroke",
+    "dur": "0.15s",
+    "timing": "cubic-bezier(0.4, 0, 0.2, 1)"
+  },
+  {
+    "tag": "SPAN",
+    "cls": "text-white transition-colors",
+    "transition": "color, background-color, border-color, text-decoration-color, fill, stroke",
+    "dur": "0.15s",
+    "timing": "cubic-bezier(0.4, 0, 0.2, 1)"
+  },
+  {
+    "tag": "BUTTON",
+    "cls": "flex shrink-0 items-center gap-1 rounded",
+    "transition": "all",
+    "dur": "0.15s",
+    "timing": "cubic-bezier(0.4, 0, 0.2, 1)"
+  },
+  {
+    "tag": "SPAN",
+    "cls": "transition-colors text-[#737196]",
+    "transition": "color, background-color, border-color, text-decoration-color, fill, stroke",
+    "dur": "0.15s",
+    "timing": "cubic-bezier(0.4, 0, 0.2, 1)"
+  },
+  {
+    "tag": "SPAN",
+    "cls": "text-white transition-colors",
+    "transition": "color, background-color, border-color, text-decoration-color, fill, stroke",
+    "dur": "0.15s",
+    "timing": "cubic-bezier(0.4, 0, 0.2, 1)"
+  },
+  {
+    "tag": "SPAN",
+    "cls": "transition-colors text-[#737196]",
+    "transition": "color, background-color, border-color, text-decoration-color, fill, stroke",
+    "dur": "0.15s",
+    "timing": "cubic-bezier(0.4, 0, 0.2, 1)"
+  },
+  {
+    "tag": "SPAN",
+    "cls": "text-white transition-colors",
+    "transition": "color, background-color, border-color, text-decoration-color, fill, stroke",
+    "dur": "0.15s",
+    "timing": "cubic-bezier(0.4, 0, 0.2, 1)"
+  }
+]
