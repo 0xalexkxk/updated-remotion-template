@@ -13,6 +13,7 @@ import rawData from "../pumpfun-screen/data/active.json";
 import { C, FONT_READY, FONT_UI, FPS } from "../vibe-screen/theme";
 import { VibeChart } from "../vibe-screen/VibeChart";
 import { DesktopPositions, type PositionData } from "./DesktopPositions";
+import { FrogHealth } from "./FrogHealth";
 
 const data = rawData as ChartData;
 export const { DURATION } = playbackWindow(data, FPS);
@@ -135,6 +136,9 @@ export const VibeDesktop: React.FC = () => {
           {dirUp ? "▲" : "▼"}
         </span>
       </div>
+
+      {/* Idle-animated frog mascot + health-bar glow (top-left). */}
+      <FrogHealth />
 
       {/* Live open position over the (otherwise empty) positions panel. */}
       <DesktopPositions box={POS_BOX} pos={pos} />
