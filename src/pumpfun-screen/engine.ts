@@ -278,12 +278,11 @@ export function buildTimeline(data: ChartData, cfg: EngineConfig): FrameView[] {
   const BASE_GOD_X = 5; // resting offset of the live edge from the right edge
 
   // Eased autoscale state (token-price units → mcap via mp at emit time).
-  // Start from a generous range that includes the launch flat at the bottom
-  // and leaves headroom above the live edge, so the chart shows the whole
-  // history from frame 1 rather than starting pre-zoomed on the live edge.
+  // These are placeholders: frame 0 snaps dispMin/dispMax to the fitted range
+  // (see the autoscale block in the loop) so the chart opens already settled —
+  // no zoom-in. Later frames ease to track the forming candle.
   let dispMin = 0;
-  const initMax = (ctx.length ? Math.max(...ctx.map((c) => c.h)) : live[0].price) * mp;
-  let dispMax = initMax * 1.6; // 60% headroom above current top for the pump
+  let dispMax = (ctx.length ? Math.max(...ctx.map((c) => c.h)) : live[0].price) * mp;
 
   let holders = 1400;
   let prevPrice = live[0].price;
@@ -457,9 +456,17 @@ export function buildTimeline(data: ChartData, cfg: EngineConfig): FrameView[] {
     const pad = (tMax - tMin) * 0.14 + tMax * 0.001;
     const targetMax = tMax + pad;
     const targetMin = Math.max(0, tMin - pad * 1.4);
-    // Slow easing — chart Y-axis settles smoothly instead of whipping.
-    dispMax += (targetMax - dispMax) * 0.035;
-    dispMin += (targetMin - dispMin) * 0.035;
+    if (f === 0) {
+      // Open already SETTLED on the fitted range — a regular chart from frame 1,
+      // no opening zoom. (Previously dispMax started 60% wide and eased in over
+      // ~1–2s, which read as the chart zooming at the start.)
+      dispMax = targetMax;
+      dispMin = targetMin;
+    } else {
+      // Slow easing — chart Y-axis settles smoothly instead of whipping.
+      dispMax += (targetMax - dispMax) * 0.035;
+      dispMin += (targetMin - dispMin) * 0.035;
+    }
 
     // ---- Tape: a fast, fresh, credible pump tape riding the REAL live mcap.
     // Emit every synthetic fill whose scheduled time has now elapsed (usually

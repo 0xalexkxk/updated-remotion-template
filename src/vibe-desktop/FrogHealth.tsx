@@ -3,10 +3,11 @@ import { Img, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { C } from "../vibe-screen/theme";
 
 /**
- * The top-left frog mascot + health bar are part of the static baseplate, so
- * this overlay re-creates that exact spot and gives it a subtle life: the frog
- * does a gentle idle bob + breathe, and the pink health bar has a soft glow
- * pulse. Coordinates are in composition px (baseplate drawn 1:1 at 2048 wide).
+ * The top-left frog mascot is part of the static baseplate, so this overlay
+ * re-creates that exact spot and gives it a subtle life: a gentle idle bob +
+ * breathe + micro tilt. The health bar stays exactly as baked into the
+ * baseplate (no added glow — the live site has none). Coordinates are in
+ * composition px (baseplate drawn 1:1 at 2048 wide).
  */
 
 const FROG = "vibe-desktop/frog.png";
@@ -14,8 +15,10 @@ const FROG = "vibe-desktop/frog.png";
 const FROG_BOX = { left: 70, top: 12, width: 58, height: 52 };
 // Cover rect (kills the baked frog so the bobbing overlay never double-exposes).
 const COVER = { left: 64, top: 4, width: 70, height: 64 };
-// Health bar glow region.
-const BAR = { left: 148, top: 31, width: 186, height: 11 };
+// Nav background behind the frog (scraped): a near-black navy at the top that
+// transitions to the strip panel #0D1435 at the bottom. The cover MUST use this
+// (not C.bg #060A1A, which is darker and read as a dark box around the frog).
+const NAV_BG = "#090E25";
 
 export const FrogHealth: React.FC = () => {
   const frame = useCurrentFrame();
@@ -27,13 +30,18 @@ export const FrogHealth: React.FC = () => {
   const breathe = 1 + Math.sin((2 * Math.PI * t) / 2.3) * 0.02;
   const tilt = Math.sin((2 * Math.PI * t) / 3.1) * 1.2;
 
-  // Health bar glow pulse (~1.4s).
-  const glow = 0.35 + 0.3 * (0.5 + 0.5 * Math.sin((2 * Math.PI * t) / 1.4));
-
   return (
     <>
-      {/* cover the baked frog */}
-      <div style={{ position: "absolute", ...COVER, background: C.bg }} />
+      {/* cover the baked frog — gradient matched to the nav (top) → strip panel
+          (bottom) so the cover is invisible, leaving the frog floating like on
+          the live site (no dark box). */}
+      <div
+        style={{
+          position: "absolute",
+          ...COVER,
+          background: `linear-gradient(180deg, ${NAV_BG} 0%, ${NAV_BG} 88%, ${C.panel} 100%)`,
+        }}
+      />
 
       {/* animated frog */}
       <Img
@@ -48,21 +56,8 @@ export const FrogHealth: React.FC = () => {
           transformOrigin: "center 80%",
         }}
       />
-
-      {/* soft glow pulse over the health bar */}
-      <div
-        style={{
-          position: "absolute",
-          left: BAR.left,
-          top: BAR.top,
-          width: BAR.width,
-          height: BAR.height,
-          borderRadius: BAR.height,
-          boxShadow: `0 0 ${10 + glow * 14}px ${2 + glow * 3}px ${C.pink}`,
-          opacity: glow,
-          pointerEvents: "none",
-        }}
-      />
+      {/* No health-bar glow: the live site has the pink bar (baked into the
+          baseplate) but NO pink halo/glow around it. */}
     </>
   );
 };
